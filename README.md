@@ -57,6 +57,8 @@ question ──► Llama2Tokenizer ──► OpMind ──► answer
 | Llama2Tokenizer | [`0x00374c1eC71877f30158A6E650acdc7dB0219370`](https://bscscan.com/address/0x00374c1eC71877f30158A6E650acdc7dB0219370#code) |
 | Weights index (135 data contracts) | [`0x2976c3e67AC260dd2AC675f3d7A7D6302e12aB14`](https://bscscan.com/address/0x2976c3e67AC260dd2AC675f3d7A7D6302e12aB14) |
 | Tokenizer index (6 data contracts) | [`0x1A78f839EFb87D6F3a6866e1F14E2D811D576460`](https://bscscan.com/address/0x1A78f839EFb87D6F3a6866e1F14E2D811D576460) |
+| OpMindAnswers (NFT) | [`0xbEE4966cf3D09c5274D73A113d2006cD68bcD9b7`](https://bscscan.com/address/0xbEE4966cf3D09c5274D73A113d2006cD68bcD9b7#code) |
+| OpMindAnswers fonts and wordmark (data contract) | [`0x87A4BF943E859EE8CC807A9Baa6E681632B87Bf8`](https://bscscan.com/address/0x87A4BF943E859EE8CC807A9Baa6E681632B87Bf8) |
 
 The model has 2.9 million parameters (d192, 3 layers, int8). A generated token costs about 14 million gas, and in a
 local test with the 550M gas limit 426 of 427 test questions got their whole answer in one call. Deploying all 145
@@ -70,14 +72,31 @@ contracts used 754,703,440 gas (0.0377 BNB).
 | [`Llama2Tokenizer.sol`](contracts/src/Llama2Tokenizer.sol) | `encode(text)` and `decode(prev, id)` over the vocabulary stored in data contracts. |
 | [`ConfigOpMind.sol`](contracts/src/ConfigOpMind.sol) | Model shape and weight offsets. |
 | [`Common.sol`](contracts/src/Common.sol) | Shared helpers for reading the data contracts. |
+| [`OpMindAnswers.sol`](contracts/src/OpMindAnswers.sol) | The NFT: `mint(prompt)` stores a question; `tokenURI` asks OpMind and draws the answer as an SVG. |
 
 `OpMind.sol` is generated: its inner loops are unrolled Yul with literal memory offsets. The compiler settings in
 [`foundry.toml`](contracts/foundry.toml) matter: only the Yul cleanup steps run, because the default optimizer sequence
 spills the hand-written loads to memory.
 
 ```bash
+git clone --depth 1 --branch v5.6.1 https://github.com/OpenZeppelin/openzeppelin-contracts contracts/lib/openzeppelin-contracts
 cd contracts && forge build --sizes
 ```
+
+## OpMind Answers (NFT)
+
+1,000 tokens, free to mint, one per transaction and five per wallet; each question can be minted once (letter case
+ignored). The contract has no owner and no admin functions.
+
+A token stores only the question and the block it was minted in. `tokenURI(id)` asks OpMind again and draws the answer
+as an SVG: the question as the call that asked it, the answer set in Instrument Serif Italic and wrapped with the
+font's own advance widths, and a 15 × 9 grid derived from the question's hash. The two font subsets (Instrument Serif
+Italic and Geist Mono, ASCII only, WOFF2, OFL) and the wordmark are stored in one data contract, so the image needs
+nothing outside the chain. Because the answer is computed on every read, `tokenURI` needs a read call with about 500M
+gas, like BscScan's Read Contract or the official BSC RPCs; with less it draws a note instead of the answer.
+`render(prompt, answer, id, blockNumber)` draws any question and answer the same way.
+
+Minting costs about 235,000 gas. Questions are 1 to 99 characters of printable ASCII with no leading or trailing space.
 
 ## Training
 
