@@ -1,0 +1,67 @@
+# topic: bsc_technical
+
+Q: What is the chain ID of BNB Smart Chain? | What is BSC's chain ID? | What chain ID does BSC use? | BSC chain id? | What is chain 56?
+A: BNB Smart Chain mainnet uses chain ID 56. The testnet uses chain ID 97.
+
+Q: What is the chain ID of opBNB? | What chain ID does opBNB use? | opBNB chain id?
+A: opBNB mainnet uses chain ID 204.
+
+Q: What consensus does BSC use? | How does BSC reach consensus? | What consensus algorithm does BNB Smart Chain use? | Is BSC proof of stake?
+A: BSC uses Proof of Staked Authority: validators chosen by staked BNB take turns producing blocks.
+
+Q: What is Proof of Staked Authority? | What is PoSA? | Explain Proof of Staked Authority. | How does PoSA work?
+A: It combines staking with a set of known validators. BNB holders stake to elect them, and they take turns producing blocks.
+
+Q: What is Parlia? | What is BSC's consensus engine called? | What does Parlia do?
+A: Parlia is the name of BSC's consensus engine, which implements Proof of Staked Authority.
+
+Q: How many validators does BSC have? | How many validators are on BNB Smart Chain? | How many validators produce blocks on BSC? | Number of BSC validators?
+A: BSC elects 45 active validators by staked BNB, and 21 of them produce blocks in each round.
+
+Q: How fast are blocks on BSC? | What is BSC's block time? | How often are blocks made on BNB Smart Chain? | How long is a block on BSC?
+A: Since the Fermi upgrade in January 2026, BSC produces a block about every 0.45 seconds.
+
+Q: How fast is finality on BSC? | When is a BSC transaction final? | How long until a BSC transaction is confirmed? | How fast does BSC confirm transactions?
+A: With fast finality, BSC transactions become final in about a second.
+
+Q: What is fast finality? | What does fast finality mean on BSC? | How does fast finality work?
+A: Validators vote on new blocks, so a block becomes irreversible within a couple of blocks instead of waiting much longer.
+
+Q: What was the Fermi upgrade? | What is the Fermi hard fork? | What did Fermi change on BSC?
+A: Fermi was a BSC hard fork in January 2026 that cut the block time to about 0.45 seconds.
+
+Q: What were Lorentz and Maxwell? | What did the Lorentz upgrade do? | What did the Maxwell upgrade do?
+A: They were 2025 BSC upgrades that cut the block time from 3 seconds to 1.5 and then 0.75 seconds.
+
+Q: What is a validator? | What does a validator do? | What are validators? | Explain validators.
+A: A validator is a node that checks transactions and produces blocks. On BSC, validators are elected by staked BNB.
+
+Q: How do I become a BSC validator? | How can I run a validator on BNB Smart Chain? | What do I need to be a BSC validator?
+A: You run a full node, register it with at least 2,000 BNB of your own stake and attract enough delegated stake to be elected.
+
+Q: What is the BSC RPC URL? | Give me a BSC RPC. | What RPC should I use for BSC? | Public RPC for BNB Smart Chain?
+A: One public RPC is https://bsc-dataseed.bnbchain.org. Wallets and apps use RPC URLs to talk to the chain.
+
+Q: What is BscScan? | What is a BSC block explorer? | How can I look up a BSC transaction? | Where can I check my BSC transaction?
+A: BscScan is a block explorer for BNB Smart Chain where you can look up transactions, wallets and contracts.
+
+Q: What language are BSC smart contracts written in? | What programming language does BSC use? | Can I use Solidity on BSC?
+A: Smart contracts on BSC are usually written in Solidity, the same language as Ethereum.
+
+Q: What is a hard fork? | What does hard fork mean? | Explain a hard fork.
+A: A hard fork is a network upgrade that changes the rules, so every node must update to keep following the chain.
+
+Q: Is BSC decentralized? | How decentralized is BNB Smart Chain? | Is BSC centralized?
+A: BSC uses a smaller validator set than some chains. That makes it fast and cheap, but less decentralized.
+
+Q: What software do BSC nodes run? | What client does BSC use? | Is BSC based on geth?
+A: Most BSC nodes run a fork of Go-Ethereum (geth) adapted to BNB Smart Chain.
+
+Q: How many transactions can BSC handle? | Is BSC scalable? | How much throughput does BSC have?
+A: BSC handles thousands of transactions per second thanks to short blocks and a high gas limit, and upgrades keep raising capacity.
+
+Q: Can I run my own BSC node? | How do I run a BSC node? | Do I need a node to use BSC?
+A: Yes, anyone can run a BSC full node with the open-source client, but most users simply connect through public RPCs.
+
+Q: What is the BSC mainnet? | What is mainnet? | Is BSC mainnet live?
+A: Mainnet is the real BNB Smart Chain network with real BNB. It has been live since 2020.

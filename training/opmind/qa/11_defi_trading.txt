@@ -1,0 +1,172 @@
+# topic: defi_trading
+
+Q: What is Uniswap? | What's Uniswap? | what is uniswap | Explain Uniswap. | uniswap dex | How does Uniswap work? | Who created Uniswap? | Can you tell me about Uniswap?
+A: Uniswap is an automated market maker exchange launched on Ethereum in 2018 by Hayden Adams. It now runs on many networks and lets anyone swap tokens or add liquidity.
+
+Q: What is Aave? | What's Aave? | what is aave | Explain the Aave protocol. | aave lending | How does Aave work? | Is Aave a lending app?
+A: Aave is a decentralized lending protocol that began as ETHLend in 2017 and now runs on Ethereum and many other networks. AAVE is its governance token.
+
+Q: What is Curve Finance? | What is Curve? | what is curve finance | Explain Curve. | curve dex stablecoins | What is Curve used for? | What does Curve do in DeFi?
+A: Curve is a DEX designed for swapping assets that should trade at nearly the same price, such as different dollar stablecoins, with very low slippage.
+
+Q: What is liquid staking? | What does liquid staking mean? | what is liquid staking | Explain liquid staking tokens. | What is an LST? | liquid staking token | How does liquid staking work?
+A: Liquid staking lets you stake coins and receive a tradable receipt token in return, so you earn staking rewards while still being able to use or sell that token.
+
+Q: What is Lido? | What is stETH? | what is lido | Explain Lido Finance. | lido steth | How does Lido staking work? | What do I get when I stake ETH with Lido? | Is stETH the same as ETH?
+A: Lido is a liquid staking protocol for Ethereum: you deposit ETH and get stETH, a separate token whose balance grows daily with rewards and normally trades near ETH's price.
+
+Q: What is restaking? | What does restaking mean? | what is restaking | Explain restaking. | eigenlayer restaking | How does restaking work? | Is restaking risky?
+A: Restaking reuses ETH that is already staked, or a liquid staking token, to also secure other services for extra rewards. It adds a further risk of being slashed.
+
+Q: What is a fiat-backed stablecoin? | What are fiat-backed stablecoins? | fiat backed stablecoin | How are stablecoins like USDT backed? | What does it mean that a stablecoin is backed by dollars? | how do fiat stablecoins keep their value
+A: A fiat-backed stablecoin is issued by a company that holds cash and short-term government bonds in reserve and redeems each token for one dollar, like USDC.
+
+Q: What is a crypto-backed stablecoin? | What is a crypto-collateralized stablecoin? | crypto backed stablecoin | How can a stablecoin be backed by crypto? | What is an overcollateralized stablecoin? | stablecoins backed by ETH, how do they work
+A: A crypto-backed stablecoin is minted against crypto locked in smart contracts, usually worth more than the coins issued, so the backing can absorb price drops.
+
+Q: What is an algorithmic stablecoin? | What are algorithmic stablecoins? | algo stablecoin | How do algorithmic stablecoins work? | Are algorithmic stablecoins safe? | What happened to TerraUSD?
+A: An algorithmic stablecoin tries to hold its peg with code that grows or shrinks its supply, often with little real collateral. Several have failed, most famously TerraUSD in 2022.
+
+Q: What is USDT? | What is Tether? | what is usdt | Explain Tether USDT. | usdt stablecoin | Who issues USDT? | Is USDT backed by dollars?
+A: Tether's USDT, launched in 2014, is one of the oldest dollar stablecoins. The company Tether issues it against its reserves, and it circulates on chains like Tron and Ethereum.
+
+Q: What is USDC? | What is USD Coin? | what is usdc | Who issues USDC? | usdc circle | Explain USDC. | What is Circle's stablecoin?
+A: USDC, or USD Coin, is a dollar stablecoin issued by Circle, a US company, since 2018. Circle publishes regular reports on the reserves backing it.
+
+Q: What is DAI? | What is the DAI stablecoin? | what is dai | Explain DAI. | dai makerdao | Who created DAI? | How is DAI created?
+A: DAI is a dollar stablecoin launched by MakerDAO in 2017 and governed by token holders instead of a company. It is minted against collateral locked in the protocol's contracts.
+
+Q: What is a stablecoin depeg? | What does depeg mean? | what is a depeg | Why did my stablecoin lose its peg? | stablecoin depegged | What happens when a stablecoin depegs? | Can a stablecoin lose its dollar value?
+A: A depeg is when a stablecoin or other pegged token trades noticeably away from its target, such as a dollar coin falling to 0.95, often because people doubt its backing.
+
+Q: What is a DEX aggregator? | What are DEX aggregators? | dex aggregator | How does a DEX aggregator work? | What is 1inch? | Why use an aggregator for swaps?
+A: A DEX aggregator compares prices across many decentralized exchanges and can split one swap between them to get you a better rate. 1inch is a well-known example.
+
+Q: What is a trading pair? | What does trading pair mean? | trading pair | What does BTC/USDT mean? | How do trading pairs work? | What is a pair in crypto trading?
+A: A trading pair names two assets that trade against each other, like BTC/USDT, where the first asset's price is quoted in units of the second.
+
+Q: What is trading volume? | What does volume mean in crypto? | 24h volume meaning | What is 24 hour volume? | Why does volume matter? | what does high volume mean
+A: Volume is the total amount of a coin traded over a period, usually 24 hours. Higher volume usually means it is easier to buy or sell without moving the price.
+
+Q: What is spot trading? | What does spot trading mean? | spot trading | Spot vs futures? | What is the spot market? | How is spot different from futures?
+A: Spot trading means buying or selling a coin at the current price for immediate settlement, so you actually own it, unlike futures, which only track its price.
+
+Q: What is a market order? | What does market order mean? | market order | How does a market order work? | What happens when I place a market order?
+A: A market order buys or sells immediately at the best prices currently available. It fills quickly, but the final price can be worse than expected in a thin market.
+
+Q: What is a limit order? | What does limit order mean? | limit order | How do limit orders work? | Can I set my own price to buy crypto? | Why didn't my limit order fill?
+A: A limit order only executes at the price you set or better. You control the price, but the order may never fill if the market does not reach it.
+
+Q: What is an order book? | What does order book mean? | order book | How does an order book work? | What is the order book on an exchange?
+A: An order book is an exchange's live list of open buy orders and sell orders at each price. A trade happens when a buyer's and a seller's prices match.
+
+Q: What is the spread in trading? | What is the bid-ask spread? | what is spread | What does spread mean in crypto? | bid ask spread | Why is the buy price higher than the sell price?
+A: The spread is the gap between the highest price buyers offer and the lowest price sellers accept. A narrow spread usually means a busy, liquid market.
+
+Q: What is leverage in crypto trading? | What does leverage mean? | what is leverage | What is margin trading? | What does 10x leverage mean? | How does leverage work? | Is leverage trading risky?
+A: Leverage means trading with borrowed funds, so a small deposit controls a larger position. It multiplies both gains and losses, and a small price move can wipe out your deposit.
+
+Q: What is liquidation in crypto? | What does liquidated mean? | what is liquidation | Why did my position get liquidated? | I got liquidated, what happened? | How does liquidation work? | What is a liquidation price?
+A: Liquidation is when a platform force-closes your leveraged position or loan because your collateral no longer covers it, and you lose some or all of that collateral.
+
+Q: What are perpetual futures? | What is a perpetual contract? | what are perps | perpetual futures | How do perpetual swaps work? | What does perp mean in crypto?
+A: Perpetual futures, or perps, are contracts that track a coin's price but never expire. Traders use them to bet on prices going up or down, often with leverage.
+
+Q: What is a funding rate? | What does funding rate mean? | funding rate | How does the funding rate work? | Why am I paying funding fees? | What is a negative funding rate?
+A: The funding rate is a periodic payment between long and short traders on perpetual futures. When it is positive longs pay shorts, and when negative shorts pay longs.
+
+Q: What do long and short mean in trading? | What does going short mean? | What is shorting crypto? | what does short mean | What does going long mean? | How do you short a coin? | long vs short
+A: Going long means you profit if the price rises. Going short means you profit if it falls, for example with futures, and losses grow if the price climbs instead.
+
+Q: What is a stop-loss order? | What is a stop loss? | stop loss | How does a stop-loss work? | What does stop loss mean? | how to limit losses on a trade automatically
+A: A stop-loss automatically sells your position when the price drops to a level you choose, to cap your loss. In fast markets it can fill at a worse price.
+
+Q: What is a bull market? | What does bull market mean? | bull market | What is a bull run? | What does bullish mean? | what does it mean to be bullish
+A: A bull market is an extended run of rising prices as new buyers pour in and optimism grows. Someone who expects gains is called bullish.
+
+Q: What is a bear market? | What does bear market mean? | bear market | What does bearish mean? | What is crypto winter? | what does it mean to be bearish
+A: A bear market is a long downturn when prices keep sliding and sentiment stays gloomy, often called a crypto winter. Bearish traders expect further declines.
+
+Q: What is a crypto ETF? | What is a Bitcoin ETF? | crypto etf | What is a spot Bitcoin ETF? | How do crypto ETFs work? | Can I buy Bitcoin through my stock broker?
+A: A crypto ETF is a fund that trades on a regular stock exchange and tracks a coin's price, giving investors exposure through a brokerage account without holding the coin.
+
+Q: What is the difference between APY and APR? | APY vs APR? | What is APY? | What is APR? | what does apy mean | What does APY mean in staking? | Why is APY higher than APR?
+A: APR is the simple yearly rate without compounding. APY includes reinvesting the earnings, so it is higher than APR for the same rate whenever rewards compound.
+
+Q: What is tokenomics? | What does tokenomics mean? | tokenomics | Explain tokenomics. | How do I read a token's tokenomics? | What is token economics?
+A: Tokenomics is a token's economic design: how many exist, who received them, how new ones are released and what the token is actually used for.
+
+Q: What is max supply? | What does max supply mean? | max supply | What is the difference between total supply and max supply? | Does every coin have a max supply? | What is a supply cap?
+A: Max supply is the most tokens that can ever exist, like Bitcoin's 21 million. Total supply is what exists now, and some coins, such as ETH, have no cap.
+
+Q: What is fully diluted valuation? | What is FDV? | what does fdv mean | FDV vs market cap? | Explain fully diluted valuation. | How is FDV calculated?
+A: Fully diluted valuation is the price times the maximum supply. A big gap between FDV and market cap means many tokens are still to be released.
+
+Q: What is token vesting? | What does vesting mean in crypto? | vesting schedule | How does token vesting work? | What is a vesting cliff? | Why are team tokens vested?
+A: Vesting releases tokens owed to the team and investors gradually over time, often after an initial cliff, so insiders cannot sell everything at launch.
+
+Q: What is a token unlock? | What are token unlocks? | token unlock | What happens when tokens unlock? | Do token unlocks affect price? | Why do prices drop at unlocks?
+A: A token unlock is a scheduled date when previously locked tokens become free to trade, which increases circulating supply and can add selling pressure.
+
+Q: What does HODL mean? | What is HODL? | hodl meaning | Why do people say hodl? | What does hodling mean? | Is HODL a typo?
+A: HODL began as a 2013 forum typo of hold and now means keeping your crypto through price swings instead of selling. Some read it as hold on for dear life.
+
+Q: What does FOMO mean? | What is FOMO in crypto? | fomo meaning | What does fomo stand for? | Why do people fomo into coins?
+A: FOMO means fear of missing out: the urge to buy because a price is rising fast and others seem to profit. It often leads to buying near a peak.
+
+Q: What does FUD mean? | What is FUD? | fud meaning | What does fud stand for? | Is this news just FUD?
+A: FUD stands for fear, uncertainty and doubt: negative news or rumors, true or not, that make people worried about a coin or project.
+
+Q: What does DYOR mean? | What is DYOR? | dyor meaning | What does do your own research mean? | How do I do my own research on a coin?
+A: DYOR means do your own research: check a project's team, code, token supply and risks yourself instead of relying on hype or tips from others.
+
+Q: What does ATH mean? | What is an all-time high? | ath meaning | What does ATH stand for? | What is ATL in crypto? | What does it mean when a coin hits a new ATH?
+A: ATH means all-time high, the highest price a coin has ever reached. ATL, all-time low, is the lowest price it has ever traded at.
+
+Q: What is a crypto whale? | What does whale mean in crypto? | whale meaning | Who are the whales? | Can whales move the price? | What is a whale wallet?
+A: A whale is a person or organization that holds a very large amount of a coin, enough that their buying or selling can move its price.
+
+Q: What does rekt mean? | What is rekt? | rekt meaning | Why do people say they got rekt? | i got rekt what does that mean
+A: Rekt is slang for wrecked: taking a heavy loss, for example after a liquidation, a crash or a scam.
+
+Q: What is a degen in crypto? | What does degen mean? | degen meaning | What is degen trading? | Why do people call themselves degens?
+A: Degen, short for degenerate, describes someone who takes extreme risks, like chasing brand-new tokens or high leverage. It is often used jokingly about oneself.
+
+Q: What does WAGMI mean? | What is WAGMI? | wagmi meaning | What does NGMI mean? | What does wagmi stand for?
+A: WAGMI means we are all gonna make it, an upbeat phrase used in crypto communities. NGMI, not gonna make it, is its opposite.
+
+Q: What is a bag holder? | What does bag holder mean? | bagholder meaning | What does holding the bag mean? | What are bags in crypto? | Am I a bag holder?
+A: A bag holder is someone left holding a token that has dropped heavily in value, often hoping for a recovery instead of selling at a loss.
+
+Q: What does moon mean in crypto? | What does to the moon mean? | moon meaning | What does mooning mean? | Why do people say wen moon?
+A: Mooning means a price rises very sharply. When people say to the moon, they are hoping a coin will climb much higher.
+
+Q: What does ape in mean? | What does aping mean in crypto? | ape in meaning | What does it mean to ape into a token? | What is aping? | Why do people say they aped in?
+A: Aping in means buying into a token quickly and heavily, without much research, usually because of hype. It is a common way to lose money.
+
+Q: What is an altcoin? | What are altcoins? | altcoin meaning | What does alt mean in crypto? | Is BNB an altcoin? | Why are they called altcoins?
+A: An altcoin is any cryptocurrency other than Bitcoin. Ether and BNB are both altcoins, as are thousands of smaller coins and tokens.
+
+Q: What is a pump and dump? | What does pump and dump mean? | pump and dump | How do pump and dump schemes work? | Is this coin being pumped and dumped? | What is a pump group?
+A: In a pump and dump, organizers hype a small coin to drive its price up, then sell their holdings to late buyers, who are left with heavy losses.
+
+Q: What is a honeypot token? | What is a honeypot in crypto? | honeypot token | How do honeypot scams work? | How do I check if a token is a honeypot? | honeypot checker
+A: A honeypot token's contract lets anyone buy but blocks ordinary holders from selling, so only the creator can cash out. Honeypot checkers simulate a sale before you buy.
+
+Q: What is a token tax? | What is a buy tax and sell tax? | token sell tax | Why does my token have a 10% tax? | Why do I need high slippage to sell this token? | What are tax tokens?
+A: A token tax is a cut the contract takes from every buy or sell. Such tokens need higher slippage, and very high or changeable taxes are a red flag.
+
+Q: What is a token presale? | What is a crypto presale? | presale meaning | How do presales work? | Are presales safe? | What does it mean to join a presale?
+A: A presale sells a new token to early buyers before it trades publicly, usually at a fixed price. Presales are also a common way for scammers to collect money and vanish.
+
+Q: What is a fair launch? | What does fair launch mean? | fair launch token | What is a fair launch in crypto? | How is a fair launch different from a presale?
+A: A fair launch makes a token available to everyone at the same moment, with no presale or reserved tokens for insiders. It does not make the token safe or valuable.
+
+Q: What is locked liquidity? | What does liquidity locked mean? | locked liquidity | Why do tokens lock liquidity? | How do I check if liquidity is locked? | What is an LP lock?
+A: Locked liquidity means the pool's LP tokens sit in a time-lock contract or are burned, so the team cannot pull the pool's funds until the lock ends, or ever.
+
+Q: What does renounced ownership mean? | What is a renounced contract? | renounced ownership | Is a renounced token safe? | Why do devs renounce ownership? | What does renounce mean in crypto?
+A: Renounced ownership means the deployer gave up the contract's owner role, so owner-only functions like changing fees can no longer be called. It does not prove the code is safe.
+
+Q: How can I avoid sandwich attacks? | How do I protect my swaps from MEV? | how to avoid getting sandwiched | How do I stop front-running bots? | MEV protection for swaps | How can I avoid MEV bots on a DEX?
+A: Keep your slippage tolerance low, avoid big swaps in small pools, and use a wallet or RPC that sends transactions privately with MEV protection.

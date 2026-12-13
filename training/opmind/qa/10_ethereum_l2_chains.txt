@@ -1,0 +1,157 @@
+# topic: ethereum_l2_chains
+
+Q: What is ETH? | What's ETH? | what is eth | What is Ether? | Explain ETH. | What is the ETH coin? | What is ETH used for? | what can i do with ether
+A: ETH is the native coin of Ethereum. It pays transaction fees, secures the network through staking and is used across its apps.
+
+Q: Who created Ethereum? | Who invented Ethereum? | Who is the founder of Ethereum? | who made ethereum | Who is Vitalik Buterin? | ethereum founder | Who came up with Ethereum?
+A: Ethereum was proposed by programmer Vitalik Buterin in a 2013 whitepaper and built together with co-founders such as Gavin Wood.
+
+Q: When did Ethereum launch? | When was Ethereum created? | How old is Ethereum? | when did ethereum start | What year did Ethereum go live? | ethereum launch date
+A: Ethereum's mainnet went live on July 30, 2015, after a 2014 crowdsale in which early supporters bought ether with bitcoin.
+
+Q: What is the maximum supply of ETH? | Does ETH have a max supply? | How many ETH are there? | eth max supply | Is ETH deflationary? | Is there a cap on ether? | Will ETH run out like Bitcoin?
+A: ETH has no fixed maximum supply. New ETH is issued to validators while base fees are burned, so the total can rise or fall over time.
+
+Q: What is EIP-1559? | What does EIP-1559 do? | Is ETH burned? | What is the base fee on Ethereum? | eip 1559 | Does Ethereum burn fees? | What is a priority fee? | what is the tip in an eth transaction
+A: EIP-1559, live since August 2021, splits each Ethereum fee into a base fee, which is burned, and an optional priority tip paid to the validator.
+
+Q: Why are Ethereum gas fees so high? | Why is Ethereum so expensive? | Why do Ethereum fees change? | why is eth gas so high | How much is gas on Ethereum? | ethereum fees | Why do gas fees go up and down on Ethereum?
+A: Ethereum blocks have limited space, so fees rise when many people transact at once and fall when it is quiet. A gas tracker shows current prices.
+
+Q: How can I pay lower fees on Ethereum? | How do I avoid high Ethereum gas fees? | How can I save on ETH gas? | cheaper eth transactions | Is there a cheaper way to use Ethereum? | how to reduce gas fees on ethereum
+A: Use a Layer 2 such as Base, Arbitrum or OP Mainnet, where the same actions usually cost far less, or wait for a quieter time on Ethereum.
+
+Q: Do I need ETH to send tokens on Ethereum? | Why do I need ETH to send USDT? | Can I send ERC-20 tokens without ETH? | need eth for gas to send tokens | Why can't I send my tokens on Ethereum? | Do I need ether to move my USDC?
+A: Yes. Every Ethereum transaction, including sending USDT or other ERC-20 tokens, needs a little ETH in the same wallet to pay the gas.
+
+Q: What was the Merge? | What is the Ethereum Merge? | When did Ethereum switch to proof of stake? | the merge ethereum | Is Ethereum proof of stake now? | What happened in September 2022 on Ethereum?
+A: The Merge, in September 2022, switched Ethereum from Proof of Work to Proof of Stake and cut its energy use by more than 99 percent.
+
+Q: Can I still mine Ethereum? | Can you mine ETH? | Is Ethereum mined? | eth mining | Can I mine ether with my GPU? | Is Ethereum mining over? | Why did ETH mining stop?
+A: No. Ethereum stopped mining at the Merge, and blocks now come from validators who stake ETH. Ethereum Classic is a separate chain that is still mined.
+
+Q: What is ETH 2.0? | What is Eth2? | Do I need to swap ETH for ETH2? | eth 2.0 | Is there an ETH2 coin? | What happened to Ethereum 2.0? | Is ETH 2.0 a new token?
+A: ETH 2.0 was an old name for Ethereum's move to Proof of Stake, completed in 2022. There is no separate ETH2 coin, and swap offers for one are scams.
+
+Q: How does staking ETH work? | What is ETH staking? | What does it mean to stake ether? | eth staking | Explain Ethereum staking. | Can I stake my ETH? | How do I earn by staking ETH?
+A: Stakers lock ETH to run validators that propose and confirm blocks. They earn rewards in ETH and are penalized if they cheat or go offline.
+
+Q: How much ETH do I need to stake? | How much ETH is needed to run a validator? | Do I need 32 ETH to stake? | minimum eth to stake | Can I stake less than 32 ETH? | eth validator requirement
+A: Running your own validator requires 32 ETH. Staking pools, liquid staking apps and exchanges let you stake smaller amounts.
+
+Q: Can I withdraw my staked ETH? | Can I unstake ETH? | How do I get my staked ETH back? | unstake eth | Is staked ETH locked forever? | What was the Shapella upgrade? | Are ETH staking withdrawals enabled?
+A: Yes. Since the Shapella upgrade in April 2023, validators can exit and withdraw their ETH, though exits may wait in a queue first.
+
+Q: How fast are blocks on Ethereum? | What is Ethereum's block time? | How long does an Ethereum transaction take? | eth block time | How often is a new Ethereum block made? | how fast is ethereum
+A: Ethereum has made a block every 12 seconds since the Merge, so a transaction with a fair fee usually confirms within a minute. Future upgrades may shorten this.
+
+Q: What is Ethereum's chain ID? | What chain ID does Ethereum use? | ethereum chain id | What is chain 1? | What is the chain ID of Ethereum mainnet? | eth mainnet chain id
+A: Ethereum mainnet uses chain ID 1. Wallets include the chain ID in every transaction so it cannot be replayed on another network.
+
+Q: What is EIP-4844? | What are blobs on Ethereum? | What is proto-danksharding? | What was the Dencun upgrade? | eip 4844 | Why did Layer 2 fees drop in 2024? | What is blob data?
+A: EIP-4844, part of the Dencun upgrade in March 2024, added blobs, a cheap temporary data space for rollups, which cut Layer 2 fees sharply.
+
+Q: What is an EIP? | What does EIP stand for? | What is an Ethereum Improvement Proposal? | what is an eip | How is Ethereum upgraded? | What is an Ethereum upgrade? | How do Ethereum upgrades work?
+A: An EIP, or Ethereum Improvement Proposal, is a public design for a change to Ethereum. Accepted EIPs ship together in named upgrades such as Dencun and Pectra.
+
+Q: Who controls Ethereum? | Who owns Ethereum? | Is Ethereum run by a company? | What is the Ethereum Foundation? | who runs ethereum | Does Vitalik control Ethereum? | Is Ethereum decentralized?
+A: No single party does. Ethereum is run by many independent validators and node operators, and the Ethereum Foundation funds research without controlling the network.
+
+Q: What is Etherscan? | What is an Ethereum block explorer? | How do I check an Ethereum transaction? | etherscan | Where can I look up my ETH transaction? | How do I track an Ethereum address?
+A: Etherscan is a website for exploring Ethereum, where you can look up any transaction, address, token or smart contract by pasting its hash or address.
+
+Q: What is Base? | What's Base? | what is base | What is the Base network? | Explain Base chain. | What is Coinbase's Layer 2? | Is Base a Layer 2? | Is Base only for Coinbase users?
+A: Base is an Ethereum Layer 2 network incubated by Coinbase and open to anyone. It launched in August 2023.
+
+Q: What is Base's chain ID? | What chain ID does Base use? | base chain id | What is chain 8453? | What is the chain ID of Base mainnet? | base network chain id
+A: Base mainnet uses chain ID 8453.
+
+Q: How do I add Base to my wallet? | How do I add Base to MetaMask? | base network metamask settings | How to connect my wallet to Base? | What RPC does Base use? | How do I set up Base in my wallet?
+A: Many wallets list Base already. Otherwise add a network with chain ID 8453, RPC URL https://mainnet.base.org and currency symbol ETH.
+
+Q: Which coin pays gas on Layer 2s like Base and Arbitrum? | What token is used for gas on Base? | Do I pay gas in ARB on Arbitrum? | gas token on base | Is gas on Optimism paid in OP? | Do I need ETH on Base? | What do I pay fees with on Arbitrum?
+A: Base, Arbitrum and OP Mainnet all charge gas in ETH. Tokens such as ARB and OP are used for governance votes, not for paying fees.
+
+Q: What is Arbitrum? | What's Arbitrum? | what is arbitrum | Explain Arbitrum. | What is Arbitrum One? | What is ARB? | Tell me about Arbitrum.
+A: Arbitrum One is an optimistic rollup on Ethereum, built by Offchain Labs and live since 2021, that runs Ethereum apps for lower fees. ARB is its governance token.
+
+Q: What is Arbitrum's chain ID? | What chain ID does Arbitrum use? | arbitrum chain id | What is chain 42161? | Arbitrum One chain ID? | arb chain id
+A: Arbitrum One, the main Arbitrum network, uses chain ID 42161.
+
+Q: What is Optimism? | What is OP Mainnet? | what is optimism | Explain Optimism. | What is the OP token? | Tell me about Optimism. | optimism layer 2
+A: OP Mainnet, often called Optimism, is an optimistic rollup on Ethereum launched in 2021. Its OP token is used for governance by the Optimism Collective.
+
+Q: What is Optimism's chain ID? | What chain ID does OP Mainnet use? | optimism chain id | What is chain 10? | OP chain id? | What is the chain ID of Optimism mainnet?
+A: OP Mainnet, the network often called Optimism, uses chain ID 10.
+
+Q: What is the OP Stack? | What does OP Stack mean? | Which chains use the OP Stack? | op stack | Is opBNB built on the OP Stack? | What software does Optimism use?
+A: The OP Stack is Optimism's open-source software for building Layer 2 chains. OP Mainnet, opBNB and many other rollups are built with it.
+
+Q: What is the Superchain? | What is the Optimism Superchain? | superchain | What does Superchain mean? | Explain the Superchain. | What is the goal of the Superchain?
+A: The Superchain is a group of OP Stack chains led by OP Mainnet that share upgrades, standards and governance, aiming to work together like one network.
+
+Q: What is Polygon? | What's Polygon? | what is polygon | What is Polygon PoS? | Explain Polygon. | Is Polygon a Layer 2? | polygon network | What is the Polygon chain?
+A: Polygon PoS is a low-fee, EVM-compatible chain that runs alongside Ethereum with its own validators, which is why it is often called a sidechain.
+
+Q: What is Polygon's chain ID? | What chain ID does Polygon use? | polygon chain id | What is chain 137? | Polygon PoS chain ID? | matic chain id
+A: Polygon PoS mainnet uses chain ID 137.
+
+Q: What is POL? | What happened to MATIC? | Is MATIC now POL? | pol token | What is the Polygon token? | MATIC vs POL? | What coin pays gas on Polygon?
+A: POL is the native token of Polygon. It replaced MATIC in September 2024 and is used for gas and staking on Polygon PoS.
+
+Q: What is a zk-rollup? | How does a zk-rollup work? | What are zero-knowledge rollups? | zk rollup | Explain zk-rollups. | What is zkSync? | What is Starknet?
+A: A zk-rollup proves each batch of transactions with a zero-knowledge validity proof that Ethereum checks. Examples include zkSync, Starknet, Linea and Scroll.
+
+Q: What is the difference between optimistic and zk-rollups? | Optimistic vs zk rollups? | How are zk-rollups different from optimistic rollups? | optimistic vs zk | Which is better, optimistic or zk rollups? | What is a fraud proof?
+A: Optimistic rollups accept batches unless someone submits a fraud proof during a challenge window, while zk-rollups prove every batch correct upfront with cryptography.
+
+Q: Why do withdrawals from optimistic rollups take seven days? | Why does withdrawing from Arbitrum take a week? | Why is the bridge withdrawal 7 days? | 7 day withdrawal | What is the challenge period? | Why is my Optimism withdrawal taking so long? | How long does it take to withdraw from a Layer 2?
+A: On optimistic rollups, withdrawals through the official bridge wait about seven days so anyone can challenge a false batch. Exchanges and third-party bridges are usually faster.
+
+Q: What is a sequencer? | What does a sequencer do? | What is a rollup sequencer? | sequencer | Who orders transactions on a Layer 2? | Explain Layer 2 sequencers.
+A: A sequencer is the server that receives a Layer 2's transactions, puts them in order and posts them in batches to Ethereum.
+
+Q: How do I get ETH onto a Layer 2? | How do I bridge ETH to Base? | How can I move ETH to Arbitrum? | bridge eth to l2 | How do I deposit ETH on Optimism? | How do I fund my wallet on Base? | Can I withdraw ETH from an exchange straight to Arbitrum?
+A: Send ETH through the Layer 2's official bridge, use a trusted third-party bridge, or withdraw from an exchange directly to that Layer 2 network.
+
+Q: Are Layer 2s as safe as Ethereum? | Is Base safe? | Are rollups secure? | l2 security | Is Arbitrum safe to use? | What are the risks of Layer 2s? | Do Layer 2s inherit Ethereum's security?
+A: Rollups post their data to Ethereum and lean on its security, but they add risks of their own, such as upgradeable contracts and a single sequencer.
+
+Q: What is a sidechain? | What are sidechains? | sidechain vs rollup | Explain sidechains. | What does sidechain mean? | Is a sidechain the same as a Layer 2?
+A: A sidechain is a separate blockchain linked to a main chain by a bridge. It relies on its own validators, so unlike a rollup it does not inherit the main chain's security.
+
+Q: What does EVM-compatible mean? | What is an EVM-compatible chain? | Can I use the same address on every EVM chain? | evm compatible meaning | Is my wallet address the same on Base and Arbitrum? | Why does my 0x address work on many chains? | What are EVM chains?
+A: An EVM-compatible chain runs Ethereum's virtual machine, so one 0x address, wallet and set of contracts work on chains like Base, Arbitrum and Polygon, with separate balances.
+
+Q: What is Solana? | What's Solana? | what is solana | What is SOL? | Explain Solana. | Tell me about Solana. | solana blockchain
+A: Solana is a high-speed Layer 1 blockchain launched in 2020 and known for low fees. Its native coin, SOL, pays fees and is staked to secure the network.
+
+Q: Is Solana EVM compatible? | Does Solana use the EVM? | solana evm | Can I send SOL to my Ethereum address? | What wallet do I need for Solana? | Do Solana addresses start with 0x?
+A: No. Solana does not run the EVM, so it uses addresses that do not start with 0x and wallets that support Solana, such as Phantom.
+
+Q: What is Avalanche? | What is AVAX? | what is avalanche | Explain Avalanche. | What is the Avalanche C-Chain? | avalanche chain id | Tell me about Avalanche.
+A: Avalanche is a Layer 1 blockchain launched in 2020 with the coin AVAX. Its main smart contract chain, the C-Chain, is EVM-compatible and uses chain ID 43114.
+
+Q: What is Tron? | What is TRX? | what is tron | Explain Tron. | Who founded Tron? | Tell me about the Tron network. | tron blockchain
+A: Tron is a Layer 1 blockchain founded by Justin Sun and popular for cheap USDT transfers. Its coin is TRX, and its addresses start with the letter T.
+
+Q: What is TRC-20? | What is a TRC20 token? | What is USDT TRC20? | trc20 | What is the difference between TRC-20 and ERC-20? | Can I send TRC-20 USDT to an Ethereum address?
+A: TRC-20 is Tron's token standard, similar to ERC-20. USDT sent as TRC-20 moves on Tron and must go to a Tron address, not an Ethereum or BSC one.
+
+Q: Who created Bitcoin? | Who invented Bitcoin? | Who is Satoshi Nakamoto? | who made bitcoin | Who is the founder of Bitcoin? | Is Satoshi Nakamoto a real person? | bitcoin creator
+A: Bitcoin was created by Satoshi Nakamoto, a pseudonym for an unknown person or group who published the Bitcoin whitepaper in 2008.
+
+Q: How many bitcoins will ever exist? | What is Bitcoin's max supply? | Is Bitcoin limited to 21 million? | btc max supply | How many bitcoins are there? | When will the last bitcoin be mined? | bitcoin supply cap
+A: Bitcoin's supply is capped at 21 million coins. Mining releases new ones on a fixed schedule, and the last should be mined around the year 2140.
+
+Q: What is a satoshi? | What is a sat? | How many satoshis are in a bitcoin? | sats meaning | What is the smallest unit of bitcoin? | Can I buy part of a bitcoin? | what are sats
+A: A satoshi, or sat, is the smallest unit of bitcoin. One bitcoin equals 100 million satoshis, so you can buy or send tiny amounts.
+
+Q: What is the Lightning Network? | How does Lightning work? | lightning network | What is Bitcoin Lightning? | Explain the Lightning Network. | Is there a Layer 2 for Bitcoin? | What are Lightning payments?
+A: The Lightning Network is a Layer 2 for Bitcoin that sends instant, low-fee payments through payment channels and settles them on the main chain later.
+
+Q: What is the difference between Bitcoin and Ethereum? | Bitcoin vs Ethereum? | BTC vs ETH? | How is Ethereum different from Bitcoin? | Is Ethereum better than Bitcoin? | btc or eth difference
+A: Bitcoin is mainly digital money secured by mining, while Ethereum is a programmable Proof of Stake platform for smart contracts, tokens and apps.
+
+Q: How long does a Bitcoin transaction take? | How fast is Bitcoin? | What is Bitcoin's block time? | btc confirmation time | Why is my Bitcoin transfer slow? | How long until Bitcoin confirms? | How long do I wait for a BTC transfer?
+A: Bitcoin adds a block about every 10 minutes, and many services wait for a few confirmations, so a transfer can take from 10 minutes to about an hour.

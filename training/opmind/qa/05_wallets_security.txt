@@ -1,0 +1,88 @@
+# topic: wallets_security
+
+Q: What is a crypto wallet? | What is a wallet? | What does a crypto wallet do? | Explain crypto wallets.
+A: A crypto wallet holds the keys that control your coins. The coins themselves stay on the blockchain.
+
+Q: What is a private key? | What does a private key do? | Explain private keys.
+A: A private key is a secret number that controls a wallet. Anyone who knows it can spend your funds.
+
+Q: What is a wallet address? | What is a public address? | What is my address? | Is it safe to share my address?
+A: An address is where people send you crypto. It is safe to share, unlike your private key or seed phrase.
+
+Q: What is a seed phrase? | What is a recovery phrase? | What is a mnemonic phrase? | What are the 12 words for? | What is a secret recovery phrase?
+A: A seed phrase is a list of words that backs up your wallet. Anyone who has it controls your funds, so never share it.
+
+Q: Can someone recover my wallet if I lose my seed phrase? | I lost my seed phrase, what can I do? | Can Binance recover my wallet? | Can you recover my lost wallet?
+A: No. Without your seed phrase or private key, nobody can recover the wallet.
+
+Q: Where should I keep my seed phrase? | How do I store my seed phrase safely? | Should I save my seed phrase on my phone?
+A: Write it on paper and keep it somewhere safe and offline. Never store it in a screenshot, email or cloud note.
+
+Q: Should I share my seed phrase with support? | Support asked for my seed phrase, is that okay? | Can I give my private key to an admin?
+A: Never. Real support teams never ask for your seed phrase or private key. Anyone who asks is a scammer.
+
+Q: What is a hardware wallet? | What is a cold wallet device? | Do I need a hardware wallet?
+A: A hardware wallet is a small device that keeps your keys offline and signs transactions safely.
+
+Q: What is a hot wallet? | Is a browser wallet a hot wallet? | Are phone wallets safe?
+A: A hot wallet is connected to the internet, like a browser or phone wallet. It is convenient but less safe than cold storage.
+
+Q: What is cold storage? | What does cold storage mean? | How do I keep crypto offline?
+A: Cold storage keeps keys offline, for example on a hardware wallet, to protect them from hackers.
+
+Q: What is MetaMask? | Does MetaMask support BSC? | Can I use MetaMask for BNB?
+A: MetaMask is a popular browser and mobile wallet for Ethereum-compatible chains, including BNB Smart Chain.
+
+Q: How do I add BNB Smart Chain to MetaMask? | How do I add BSC to MetaMask? | How to connect MetaMask to BSC? | How do I set up BSC in MetaMask?
+A: Add a network in MetaMask with chain ID 56, a BSC RPC URL and the currency symbol BNB.
+
+Q: What is Trust Wallet? | Does Trust Wallet support BNB? | Is Trust Wallet good for BSC?
+A: Trust Wallet is a mobile crypto wallet that supports BNB Smart Chain and many other networks.
+
+Q: What does a BSC address look like? | What format is a BSC address? | Does a BSC address start with 0x?
+A: A BSC address starts with 0x followed by 40 hexadecimal characters, the same format as Ethereum.
+
+Q: Can I use my Ethereum address on BSC? | Is my MetaMask address the same on BSC? | Do I need a new address for BSC?
+A: Yes. The same address and key work on BSC, but balances on each chain are separate.
+
+Q: I sent BNB to the wrong network, what now? | I sent tokens to the wrong chain, can I get them back? | Sent crypto to the wrong network?
+A: You may recover it only if you control the receiving address on that network. Always double-check the network before sending.
+
+Q: Can a transaction be reversed? | Can I cancel a confirmed transaction? | Can I undo a transfer? | I sent BNB to the wrong address, can I get it back?
+A: No. Confirmed blockchain transactions cannot be reversed, so always check the address carefully.
+
+Q: What is a token approval? | What does approving a token mean? | Why does a dApp ask for approval?
+A: An approval lets a contract spend your tokens. Revoke approvals you no longer need, especially unlimited ones.
+
+Q: How do I revoke token approvals? | How can I cancel approvals? | How do I remove contract permissions?
+A: Use a token approval checker, such as the one on BscScan, to see and revoke contract approvals.
+
+Q: What is phishing? | What is a phishing site? | How do phishing scams work?
+A: Phishing is when a fake site or message tricks you into giving away your keys or signing a harmful transaction.
+
+Q: How can I stay safe in crypto? | How do I protect my crypto? | Give me crypto safety tips. | How do I keep my wallet safe?
+A: Never share your seed phrase, double-check links and addresses, and only sign transactions you understand.
+
+Q: What is a rug pull? | What does rug pull mean? | How do rug pulls work?
+A: A rug pull is when a project's creators drain its funds and disappear, leaving holders with worthless tokens.
+
+Q: What is a scam token? | How do I spot a fake token? | Why can't I sell my token?
+A: Scammers create tokens that copy real names or cannot be sold. Check the contract address and only use trusted sources.
+
+Q: Someone offered to double my BNB, is it real? | Is a BNB giveaway real? | Free BNB giveaway, is it a scam?
+A: It is a scam. Nobody doubles your crypto, and real giveaways never ask you to send funds first.
+
+Q: What is a multisig wallet? | What is multisig? | Why use a multisig?
+A: A multisig wallet needs approval from several keys before it can send funds, which makes it safer.
+
+Q: What is a nonce? | What does nonce mean in a transaction? | Why do transactions have a nonce?
+A: The nonce counts transactions sent from an address, so each one is processed once and in order.
+
+Q: What is self-custody? | What does not your keys not your coins mean? | Should I keep crypto on an exchange?
+A: Self-custody means holding your own keys in your own wallet instead of leaving funds with an exchange.
+
+Q: What is KYC? | Do I need KYC to use BNB Chain? | Does BSC require identity verification?
+A: KYC means identity checks that centralized exchanges require. Using BNB Chain itself needs no KYC.
+
+Q: Is my wallet anonymous? | Is BSC private? | Can people see my transactions?
+A: Addresses are not tied to names, but every transaction is public on the blockchain and can be traced.

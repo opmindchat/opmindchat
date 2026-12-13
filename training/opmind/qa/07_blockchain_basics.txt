@@ -1,0 +1,103 @@
+# topic: blockchain_basics
+
+Q: What is a blockchain? | What's a blockchain? | Explain blockchain. | How does a blockchain work? | what is blockchain
+A: A blockchain is a shared ledger copied across many computers. Records are grouped into blocks that are very hard to change.
+
+Q: What is a block? | What is a block in a blockchain? | What does a block contain?
+A: A block is a batch of transactions added to the chain together, linked to the block before it.
+
+Q: What is a transaction? | What is a crypto transaction? | What does a transaction do?
+A: A transaction is a signed message that moves crypto or calls a smart contract.
+
+Q: What is a smart contract? | What are smart contracts? | Explain smart contracts. | How do smart contracts work?
+A: A smart contract is a program stored on a blockchain. It runs exactly as written whenever someone calls it.
+
+Q: What is a node? | What does a blockchain node do? | Explain nodes.
+A: A node is a computer that keeps a copy of the blockchain and checks new blocks and transactions.
+
+Q: What is consensus? | What is a consensus mechanism? | How do blockchains agree?
+A: Consensus is how a blockchain's nodes agree on which blocks are valid and in what order.
+
+Q: What is Proof of Work? | What is PoW? | How does Proof of Work work?
+A: In Proof of Work, miners compete with computing power to add blocks, as in Bitcoin.
+
+Q: What is Proof of Stake? | What is PoS? | How does Proof of Stake work?
+A: In Proof of Stake, validators lock up coins as stake and are chosen to add blocks.
+
+Q: What is mining? | What is crypto mining? | How does mining work?
+A: Mining is how Proof of Work chains like Bitcoin add blocks, using computers to solve puzzles for rewards.
+
+Q: What is a Layer 1? | What is an L1? | What does Layer 1 mean?
+A: A Layer 1 is a main blockchain, like Bitcoin, Ethereum or BNB Smart Chain.
+
+Q: What is a Layer 2? | What is an L2? | What does Layer 2 mean? | Explain Layer 2.
+A: A Layer 2 is a network built on a main blockchain to make transactions faster and cheaper. opBNB is one example.
+
+Q: What is a rollup? | What are rollups? | What is an optimistic rollup?
+A: A rollup bundles many transactions off the main chain and posts the results back to it, which lowers fees.
+
+Q: What is the EVM? | What is the Ethereum Virtual Machine? | Explain the EVM.
+A: The EVM, or Ethereum Virtual Machine, runs smart contracts. BNB Smart Chain uses it too.
+
+Q: What is Solidity? | What language are smart contracts written in? | Is Solidity hard to learn?
+A: Solidity is the main programming language for smart contracts on Ethereum and BNB Smart Chain.
+
+Q: What is Bitcoin? | What's Bitcoin? | Explain Bitcoin. | what is btc
+A: Bitcoin is the first cryptocurrency, launched in 2009. It is peer-to-peer digital money secured by Proof of Work.
+
+Q: What is Ethereum? | What's Ethereum? | Explain Ethereum.
+A: Ethereum is a blockchain for smart contracts and decentralized apps. Its native coin is ether, or ETH.
+
+Q: What is the difference between Bitcoin and BNB? | BNB vs Bitcoin? | How is BNB different from Bitcoin?
+A: Bitcoin is mainly digital money. BNB powers BNB Chain, paying for smart contracts, apps and transactions.
+
+Q: What is the difference between Ethereum and BSC? | BSC vs Ethereum? | Is BSC better than Ethereum?
+A: Both run the EVM. BSC has faster blocks and lower fees, while Ethereum has more validators and the larger ecosystem.
+
+Q: What is cryptocurrency? | What is crypto? | Explain cryptocurrency. | What does crypto mean?
+A: A cryptocurrency is digital money secured by cryptography and recorded on a blockchain.
+
+Q: What is a hash? | What is hashing? | What does a hash do?
+A: A hash is a short fingerprint of data. Changing the data even slightly gives a completely different hash.
+
+Q: What is a dApp? | What is a decentralized app? | Explain dApps.
+A: A dApp is a decentralized application that runs on smart contracts instead of a company's servers.
+
+Q: What is Web3? | What does Web3 mean? | Explain Web3.
+A: Web3 is the idea of an internet where users own their data and assets through blockchains and wallets.
+
+Q: What is a mempool? | Where do pending transactions wait?
+A: The mempool is where pending transactions wait before a validator puts them in a block.
+
+Q: What is an RPC? | What is an RPC endpoint? | What does RPC mean in crypto?
+A: An RPC endpoint is a server address that wallets and apps use to read from and send transactions to a blockchain.
+
+Q: What is eth_call? | What is a read-only call? | What is a view function?
+A: eth_call asks a node to run a contract function without sending a transaction, so it is free and changes nothing.
+
+Q: What is a gas limit? | What happens if gas runs out? | What does out of gas mean?
+A: The gas limit is the most gas a transaction may use. If it runs out, the transaction fails.
+
+Q: What is a testnet? | What is a crypto testnet? | Why use a testnet?
+A: A testnet is a practice network with free tokens for testing apps before going live.
+
+Q: What is a crypto exchange? | Where can I trade crypto? | What are exchanges?
+A: An exchange is a platform to buy, sell and trade crypto, either centralized like Binance or decentralized like PancakeSwap.
+
+Q: What is a DAO? | What is a decentralized autonomous organization? | How do DAOs work?
+A: A DAO is an organization run by rules in smart contracts, where token holders vote on decisions.
+
+Q: What is an airdrop? | What are crypto airdrops? | Are airdrops free money?
+A: An airdrop is a free distribution of tokens to wallets, often to reward early users. Beware of fake airdrops.
+
+Q: What is a block explorer? | How do I check a transaction? | How do I see blockchain data?
+A: A block explorer is a website that shows blocks, transactions and addresses, like BscScan for BNB Smart Chain.
+
+Q: What is decentralization? | Why does decentralization matter? | What does decentralized mean?
+A: Decentralization means no single party controls the network, which makes it harder to censor or shut down.
+
+Q: What is a halving? | What is the Bitcoin halving?
+A: The halving cuts Bitcoin's mining reward in half about every four years. BNB has no halving.
+
+Q: What is a wallet signature? | What does signing a transaction mean? | Why do I sign messages?
+A: Signing proves you own an address without revealing your key. Only sign messages and transactions you understand.

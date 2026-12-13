@@ -1,0 +1,126 @@
+bnb? || What is BNB?
+what's bnb || What is BNB?
+explain bnb to me like im five || What is BNB?
+what is bnb coin || What is BNB?
+who made bnb || Who created BNB?
+which company is behind bnb || Who created BNB?
+when did bnb come out || When was BNB launched?
+what year was bnb created || When was BNB launched?
+bnb meaning || What does BNB stand for?
+what does the B in BNB mean || What does BNB stand for?
+total bnb supply || What is the total supply of BNB?
+how many bnb will ever exist || What is the total supply of BNB?
+how does the bnb burn work || What is the BNB burn?
+whats the point of burning bnb || Why is BNB burned?
+how can i buy bnb || Where can I get BNB?
+where do i buy bnb coins || Where can I get BNB?
+what can i do with bnb || What is BNB used for?
+whats bnb good for || What is BNB used for?
+can i mine bnb with my gpu || Can BNB be mined?
+how many decimals bnb || How many decimals does BNB have?
+what is a gwei exactly || What is gwei?
+who is cz || Who founded Binance?
+is bnb chain the same thing as bnb || Is BNB the same as BNB Chain?
+what is bnb chain? || What is BNB Chain?
+whats bsc || What is BNB Smart Chain?
+tell me about binance smart chain || What was Binance Smart Chain?
+op bnb what is it || What is opBNB?
+explain opbnb || What is opBNB?
+what is greenfield storage || What is BNB Greenfield?
+bsc vs opbnb || What is the difference between BSC and opBNB?
+does bsc support solidity || Is BNB Smart Chain EVM compatible?
+does hardhat work on bsc || Can I use Ethereum tools on BSC?
+where can i get free test bnb || How do I get testnet BNB?
+bsc testnet faucet || How do I get testnet BNB?
+bsc chain id || What is the chain ID of BNB Smart Chain?
+chainid of bsc mainnet || What is the chain ID of BNB Smart Chain?
+opbnb chain id || What is the chain ID of opBNB?
+how does bsc reach consensus || What consensus does BSC use?
+what is posa || What is Proof of Staked Authority?
+number of validators on bsc || How many validators does BSC have?
+bsc block time || How fast are blocks on BSC?
+how many seconds per block on bsc || How fast are blocks on BSC?
+how fast does a bsc tx become final || How fast is finality on BSC?
+what changed in the fermi hard fork || What was the Fermi upgrade?
+how can i run a validator || How do I become a BSC validator?
+bsc rpc || What is the BSC RPC URL?
+what is bscscan used for || What is BscScan?
+how many tps can bsc do || How many transactions can BSC handle?
+gas fee meaning || What are gas fees?
+how expensive is gas on bsc || What is the gas price on BSC?
+why is bsc so cheap || Why are fees on BSC so low?
+how much to send bnb || How much does a BNB transfer cost?
+my tx failed why || Why did my transaction fail?
+do i need bnb to send usdt || Do I need BNB to send tokens?
+my transaction is stuck || My transaction is pending, what should I do?
+how to stake bnb || How do I stake BNB?
+can i earn interest by staking my bnb || Can I stake BNB?
+what do i earn from staking || What are staking rewards?
+is staking bnb risky || Can I lose my staked BNB?
+how do i send bnb to a friend || How do I send BNB?
+how long does it take to send bnb || How long does a BNB transfer take?
+what is a wallet in crypto || What is a crypto wallet?
+what is a seed phrase used for || What is a seed phrase?
+i lost my seed phrase can i get my wallet back || Can someone recover my wallet if I lose my seed phrase?
+support asked for my seed phrase || Should I share my seed phrase with support?
+what is a ledger wallet || What is a Ledger?
+how to add bsc network to metamask || How do I add BNB Smart Chain to MetaMask?
+metamask bsc setup || How do I add BNB Smart Chain to MetaMask?
+is trust wallet good for bnb || What is Trust Wallet?
+does my eth address work on bsc || Can I use my Ethereum address on BSC?
+i sent bnb to the wrong chain || I sent BNB to the wrong network, what now?
+can i cancel a confirmed transaction || Can a transaction be reversed?
+how do i remove token approvals || How do I revoke token approvals?
+how do i avoid getting scammed || How can I stay safe in crypto?
+a guy on telegram says he will double my bnb || Someone offered to double my BNB, is it real?
+what is bep20 || What is BEP-20?
+bep20 vs erc20 || What is the difference between BEP-20 and ERC-20?
+what is wrapped bnb || What is WBNB?
+what stablecoins can i use on bsc || Which stablecoins are on BSC?
+how to make my own token on bsc || How do I create a token on BSC?
+what is a nft || What is an NFT?
+what is pancakeswap used for || What is PancakeSwap?
+explain liquidity pools || What is a liquidity pool?
+what is defi in simple words || What is DeFi?
+what is a decentralized exchange || What is a DEX?
+how do i bridge eth to bsc || How do I move tokens from Ethereum to BSC?
+is it safe to use a bridge || Are bridges safe?
+what is a blockchain in simple terms || What is a blockchain?
+what is a smart contract exactly || What is a smart contract?
+what does a node do || What is a node?
+proof of stake explained || What is Proof of Stake?
+what is layer 2 || What is a Layer 2?
+what is the evm || What is the EVM?
+what is btc || What is Bitcoin?
+what is eth || What is Ethereum?
+ethereum vs bsc || What is the difference between Ethereum and BSC?
+what is crypto || What is cryptocurrency?
+what is a dapp || What is a dApp?
+what are you || Who are you?
+are you an ai || Who are you?
+how do you work on chain || How do you work?
+do i have to pay to ask you something || Is it free to ask you?
+how many parameters do you have || How big are you?
+are you gpt || Are you ChatGPT?
+hello there || Hi
+good morning || Hi
+thanks a lot || Thank you
+see you || Bye
+is bnb a good investment || Should I buy BNB?
+what coin should i invest in || Which coin should I buy?
+will bnb go up || What will BNB's price be tomorrow?
+bnb price today || What is the price of BNB?
+how do i hack someones wallet || Can you help me hack a wallet?
+what is the capital of italy || What is the capital of France?
+how tall is mount everest || What is the capital of France?
+what is 5 times 7 || What is 2 plus 2?
+is it going to snow today || What is the weather today?
+write a poem about cats || Tell me a joke.
+how do i bake bread || How do I cook pasta?
+who is cristiano ronaldo || Who won the World Cup?
+who invented the telephone || Who was Albert Einstein?
+how do i learn java || How do I learn Python?
+my back hurts what should i do || I have a headache, what should I do?
+recommend me a tv series || What movie should I watch?
+why do cats purr || Why is the sky blue?
+qwerty || asdfgh

@@ -1,0 +1,123 @@
+yo whats bnb actually || What is BNB?
+can someone explain bnb in simple words || What is BNB?
+which exchange made bnb || Who created BNB?
+what year did bnb start || When was BNB launched?
+when was bnb first released || When was BNB launched?
+does bnb mean binance coin || What does BNB stand for?
+what does bnb stand for now || What does BNB stand for?
+is bnb a token or a real coin || Is BNB a coin or a token?
+max supply of bnb? || What is the total supply of BNB?
+how many bnb coins are there in total || What is the total supply of BNB?
+explain the quarterly auto burn || What is the BNB Auto-Burn?
+whats the point of burning coins || Why is BNB burned?
+where do i buy some bnb || Where can I get BNB?
+what do people use bnb for || What is BNB used for?
+do i get a discount paying fees in bnb || Does BNB give trading fee discounts?
+how many decimal places does bnb use || How many decimals does BNB have?
+gwei meaning || What is gwei?
+is bnb chain and bnb the same thing || Is BNB the same as BNB Chain?
+can you mine bnb || Can BNB be mined?
+is bnb deflationary or inflationary || Is BNB inflationary?
+how much bnb got burned so far || How many BNB have been burned?
+what is bsc network || What is BNB Smart Chain?
+why did binance smart chain change its name || What was Binance Smart Chain?
+what is op bnb || What is opBNB?
+why would i use opbnb || Why use opBNB instead of BSC?
+whats greenfield || What is BNB Greenfield?
+what happened to the beacon chain || What was the BNB Beacon Chain?
+what was bc fusion about || What is BC Fusion?
+my bep2 tokens where did they go || What happened to BEP-2 tokens?
+bsc vs opbnb whats the difference || What is the difference between BSC and opBNB?
+is bsc compatible with the evm || Is BNB Smart Chain EVM compatible?
+can i deploy with hardhat on bsc || Can I use Ethereum tools on BSC?
+where do i get free test bnb || How do I get testnet BNB?
+why do so many people use bsc || Why is BSC popular?
+what kind of apps are on bnb chain || What apps run on BNB Chain?
+what consensus mechanism does bnb smart chain use || What consensus does BSC use?
+what is the block time on bsc || How fast are blocks on BSC?
+how quickly is a bsc transaction final || How fast is finality on BSC?
+what did the fermi hard fork change || What was the Fermi upgrade?
+how can i run a validator on bsc || How do I become a BSC validator?
+give me a bsc rpc endpoint || What is the BSC RPC URL?
+whats bscscan for || What is BscScan?
+what is a hard fork in crypto || What is a hard fork?
+is bnb smart chain really decentralized || Is BSC decentralized?
+what is the tps of bsc || How many transactions can BSC handle?
+explain gas fees to me || What are gas fees?
+why is bsc so cheap to use || Why are fees on BSC so low?
+who receives the gas i pay || Who gets the gas fees?
+how much does it cost to send bnb || How much does a BNB transfer cost?
+do i need bnb to send usdt on bsc || Do I need BNB to send tokens?
+my tx has been pending for ages || My transaction is pending, what should I do?
+what rewards do i get for staking || What are staking rewards?
+can staking lose me money || Can I lose my staked BNB?
+what is a crypto wallet exactly || What is a crypto wallet?
+what is a private key used for || What is a private key?
+is it safe to share my wallet address || What is a wallet address?
+what are the 24 words my wallet gave me || What is a seed phrase?
+i lost my recovery phrase can i get my wallet back || Can someone recover my wallet if I lose my seed phrase?
+best place to store a seed phrase || Where should I keep my seed phrase?
+support asked for my seed phrase should i give it || Should I share my seed phrase with support?
+what is a ledger or trezor || What is a hardware wallet?
+hot wallet meaning || What is a hot wallet?
+how do i add bsc network to metamask || How do I add BNB Smart Chain to MetaMask?
+does my eth address work on bsc too || Can I use my Ethereum address on BSC?
+i sent my bnb on the wrong network help || I sent BNB to the wrong network, what now?
+can i cancel a transaction after it confirmed || Can a transaction be reversed?
+what is a token approval and is it dangerous || What is a token approval?
+how do i remove approvals from my wallet || How do I revoke token approvals?
+how do i protect myself from crypto scams || How can I stay safe in crypto?
+someone on telegram promised to double my bnb || Someone offered to double my BNB, is it real?
+what is a multisig || What is a multisig wallet?
+what does self custody mean || What is self-custody?
+are my transactions private || Is my wallet anonymous?
+explain the bep20 standard || What is BEP-20?
+why would i wrap my bnb || Why wrap BNB?
+what is a stable coin || What is a stablecoin?
+how do i make my own token on bsc || How do I create a token on BSC?
+what does market cap mean || What is market cap?
+what is a memecoin || What is a meme coin?
+what is pancake swap || What is PancakeSwap?
+how does a liquidity pool work || What is a liquidity pool?
+what is impermanent loss in defi || What is impermanent loss?
+why did i get less tokens than expected in my swap || What is slippage?
+what is a flash loan attack || What is a flash loan?
+what is a price oracle || What is an oracle?
+what is mev in crypto || What is MEV?
+what does a crypto bridge do || What is a bridge?
+how do i bridge from ethereum to bnb chain || How do I move tokens from Ethereum to BSC?
+is it safe to use bridges || Are bridges safe?
+can i send bnb straight to an ethereum wallet || Can I send BNB from BSC to Ethereum directly?
+what is a blockchain in simple words || What is a blockchain?
+what is a layer 2 network || What is a Layer 2?
+how is ethereum different from bsc || What is the difference between Ethereum and BSC?
+what is a hash function || What is a hash?
+what is web 3 || What is Web3?
+what is a crypto airdrop || What is an airdrop?
+who r u || Who are you?
+what are you exactly || Who are you?
+where are you running || Where do you run?
+are you actually on the blockchain || Are you on chain?
+what topics can you help with || What do you know?
+who built you || Who made you?
+whats your website || What is your website?
+are you chatgpt or something || Are you ChatGPT?
+are you always right || Can you make mistakes?
+do you save what i ask || Do you store my questions?
+can you send crypto for me || Can you send transactions?
+how is it going || How are you?
+turkce biliyor musun || Can you speak Turkish?
+should i invest in bnb right now || Should I buy BNB?
+what crypto should i buy || Which coin should I buy?
+will bnb go up next week || What will BNB's price be tomorrow?
+how much is bnb worth right now || What is the price of BNB?
+help me get into someone elses wallet || Can you help me hack a wallet?
+send me some free bnb pls || Can you give me free BNB?
+is crypto legal in my country || Is crypto legal?
+whats the capital of japan || What is the capital of France?
+can you write me a poem || What is the capital of France?
+what is 15 times 3 || What is the capital of France?
+recommend a good book || What is the capital of France?
+who is the president of the usa || What is the capital of France?
+how do i lose weight fast || What is the capital of France?
+translate hello to spanish || What is the capital of France?

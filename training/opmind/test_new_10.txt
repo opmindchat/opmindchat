@@ -1,0 +1,52 @@
+hey so what exactly is ether, the coin i mean || What is ETH?
+who's the guy that started ethereum || Who created Ethereum?
+ethereum has been around since when? || When did Ethereum launch?
+is there a limit on how much eth can ever be made || What is the maximum supply of ETH?
+do eth fees get destroyed somehow || What is EIP-1559?
+why does a simple swap on ethereum cost so much || Why are Ethereum gas fees so high?
+any way to make my eth transactions cost less || How can I pay lower fees on Ethereum?
+do i have to hold ether just to transfer my usdc on ethereum || Do I need ETH to send tokens on Ethereum?
+what changed with ethereum back in 2022 || What was the Merge?
+can my graphics card still earn eth || Can I still mine Ethereum?
+someone says i have to convert my eth to eth2, is that true || What is ETH 2.0?
+what happens when i stake my ether || How does staking ETH work?
+i only have 2 eth, can i still stake it || How much ETH do I need to stake?
+if i stake my eth can i ever take it out || Can I withdraw my staked ETH?
+how many seconds between ethereum blocks || How fast are blocks on Ethereum?
+what network id is ethereum mainnet || What is Ethereum's chain ID?
+how did ethereum make rollup data cheaper in 2024 || What is EIP-4844?
+what are these eip numbers people keep talking about || What is an EIP?
+who is in charge of ethereum, like a boss or company || Who controls Ethereum?
+which site shows ethereum transactions and wallets || What is Etherscan?
+hi, whats this base chain from coinbase || What is Base?
+what number do i put as chain id for base || What is Base's chain ID?
+base isnt showing up in my metamask, how do i get it there || How do I add Base to my wallet?
+what currency do base transactions cost || Which coin pays gas on Layer 2s like Base and Arbitrum?
+heard about arbitrum, what is that thing || What is Arbitrum?
+which chain id should i enter for arbitrum || What is Arbitrum's chain ID?
+is optimism a blockchain or what || What is Optimism?
+chain id number for op mainnet pls || What is Optimism's chain ID?
+what is this op stack thing that chains get built with || What is the OP Stack?
+i keep hearing superchain from the op people, meaning? || What is the Superchain?
+is polygon its own blockchain || What is Polygon?
+what id does the polygon network have || What is Polygon's chain ID?
+my matic turned into pol, what is that || What is POL?
+how does a rollup using zk proofs work || What is a zk-rollup?
+how do fraud proofs compare to validity proofs || What is the difference between optimistic and zk-rollups?
+why do i have to wait a week to get my eth back from base to ethereum || Why do withdrawals from optimistic rollups take seven days?
+what part of a layer 2 batches transactions and sends them to ethereum || What is a sequencer?
+i want to use apps on base but my eth is on ethereum mainnet, how || How do I get ETH onto a Layer 2?
+how risky are layer 2 networks compared to mainnet || Are Layer 2s as safe as Ethereum?
+how is a sidechain different from a normal blockchain || What is a sidechain?
+why is my metamask address identical on polygon and base || What does EVM-compatible mean?
+heard solana is super fast, what is it || What is Solana?
+does solana work with ethereum wallets and addresses || Is Solana EVM compatible?
+what kind of blockchain is avax || What is Avalanche?
+people send usdt on tron, what is tron exactly || What is Tron?
+exchange asks erc20 or trc20 for usdt, what does trc20 mean || What is TRC-20?
+who wrote the bitcoin whitepaper || Who created Bitcoin?
+will they ever print more bitcoin || How many bitcoins will ever exist?
+how much is 1 sat in btc || What is a satoshi?
+how can bitcoin payments be instant and cheap || What is the Lightning Network?
+are bitcoin and ethereum basically the same thing || What is the difference between Bitcoin and Ethereum?
+my btc transfer has been pending for 30 min, is that normal || How long does a Bitcoin transaction take?

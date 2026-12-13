@@ -1,0 +1,112 @@
+# topic: tokens_defi_bridges
+
+Q: What is BEP-20? | What is a BEP-20 token? | Explain BEP-20. | What is the BEP20 standard?
+A: BEP-20 is the token standard on BNB Smart Chain. It works like Ethereum's ERC-20.
+
+Q: What is the difference between BEP-20 and ERC-20? | BEP-20 vs ERC-20? | Are BEP-20 and ERC-20 the same?
+A: They work the same way. BEP-20 tokens live on BNB Smart Chain, while ERC-20 tokens live on Ethereum.
+
+Q: What is WBNB? | What is wrapped BNB? | Explain WBNB.
+A: WBNB is wrapped BNB, a BEP-20 token worth exactly one BNB that smart contracts and exchanges can use.
+
+Q: Why wrap BNB? | Why do I need WBNB? | What is the point of wrapping BNB?
+A: BNB itself is not a BEP-20 token. Wrapping it as WBNB lets DeFi contracts handle it like any other token.
+
+Q: What is a stablecoin? | What are stablecoins? | Explain stablecoins.
+A: A stablecoin is a token designed to keep a steady value, usually one US dollar.
+
+Q: Which stablecoins are on BSC? | Is USDT on BSC? | Can I use USDC on BNB Smart Chain?
+A: Popular stablecoins on BSC include USDT and USDC, issued as BEP-20 tokens.
+
+Q: What is a token? | What is a crypto token? | Explain tokens.
+A: A token is a digital asset created by a smart contract on an existing blockchain, like a BEP-20 token on BSC.
+
+Q: What is the difference between a coin and a token? | Coin vs token? | Is a token the same as a coin?
+A: A coin is a blockchain's native currency, like BNB. A token is created by a smart contract on that chain.
+
+Q: How do I create a token on BSC? | How can I make my own BEP-20 token? | How to launch a token on BNB Smart Chain?
+A: Deploy a BEP-20 smart contract, for example with OpenZeppelin's standard code, and pay the gas in BNB.
+
+Q: What is an NFT? | What are NFTs? | Explain NFTs.
+A: An NFT is a unique token that proves ownership of a digital item. On BSC, NFTs follow standards like BEP-721.
+
+Q: What is BEP-721? | What is the NFT standard on BSC? | How are NFTs made on BSC?
+A: BEP-721 is BSC's NFT standard, matching Ethereum's ERC-721.
+
+Q: What is a token contract address? | Why does the contract address matter? | How do I find a token's contract?
+A: It is the address of the smart contract behind a token. Always check it on BscScan to avoid fake tokens.
+
+Q: What is market cap? | What does market capitalization mean? | How is market cap calculated?
+A: Market cap is a coin's price times its circulating supply. It shows how big a project is.
+
+Q: What is circulating supply? | What does circulating supply mean?
+A: Circulating supply is the number of coins that are available and moving in the market.
+
+Q: What is a meme coin? | Are meme coins safe? | What are meme tokens?
+A: A meme coin is a token driven by internet jokes and community hype rather than a specific use. They are very risky.
+
+Q: What is DeFi? | What is decentralized finance? | Explain DeFi. | what is defi
+A: DeFi means decentralized finance: lending, trading and earning with smart contracts instead of banks.
+
+Q: What is a DEX? | What is a decentralized exchange? | Explain DEX.
+A: A DEX is a decentralized exchange where you swap tokens directly from your wallet through smart contracts.
+
+Q: What is a CEX? | What is a centralized exchange? | DEX vs CEX?
+A: A CEX is a centralized exchange run by a company that holds your funds, like Binance. A DEX runs on smart contracts.
+
+Q: What is PancakeSwap? | What's PancakeSwap? | Is PancakeSwap on BSC? | How does PancakeSwap work?
+A: PancakeSwap is a popular decentralized exchange on BNB Smart Chain where you swap tokens without a middleman.
+
+Q: What is a liquidity pool? | How do liquidity pools work? | What is providing liquidity?
+A: A liquidity pool holds two tokens in a smart contract so people can swap between them, and providers earn fees.
+
+Q: What is impermanent loss? | Explain impermanent loss. | Can I lose money providing liquidity?
+A: It is the value you can lose by providing liquidity when the prices of the pooled tokens move apart.
+
+Q: What is slippage? | What does slippage tolerance mean? | Why did I get less than expected in a swap?
+A: Slippage is the difference between the expected price of a swap and the price you actually get.
+
+Q: What is yield farming? | What is farming in DeFi? | Is yield farming worth it?
+A: Yield farming means moving crypto between DeFi apps to earn rewards. It can pay well but carries real risks.
+
+Q: What is DeFi lending? | How does crypto lending work? | Can I borrow crypto?
+A: DeFi lending apps let you deposit crypto to earn interest or borrow against your own collateral.
+
+Q: What is Venus? | What is Venus Protocol? | Is there lending on BSC?
+A: Venus is a lending and borrowing protocol on BNB Smart Chain.
+
+Q: What is an AMM? | What is an automated market maker? | How do AMMs price tokens?
+A: An AMM prices swaps with a formula based on the tokens in a pool instead of an order book.
+
+Q: Is DeFi safe? | What are the risks of DeFi? | Can I lose money in DeFi?
+A: DeFi has risks such as bugs, hacks and scams. Use well-known apps and never invest more than you can afford to lose.
+
+Q: What is TVL? | What does total value locked mean?
+A: TVL, total value locked, is how much crypto is deposited in DeFi apps on a chain.
+
+Q: What is a flash loan? | How do flash loans work?
+A: A flash loan borrows funds without collateral and must be repaid in the same transaction.
+
+Q: What is an oracle? | What are price oracles? | Why do smart contracts need oracles?
+A: An oracle brings outside data, like prices, onto the blockchain for smart contracts to use.
+
+Q: What is MEV? | What is front-running? | What is a sandwich attack?
+A: MEV is the profit bots or block producers make by reordering transactions, for example by front-running swaps.
+
+Q: What is a bridge? | What is a crypto bridge? | How do bridges work? | Explain cross-chain bridges.
+A: A bridge moves tokens between blockchains, usually by locking them on one chain and issuing them on the other.
+
+Q: How do I move tokens from Ethereum to BSC? | How can I bridge to BSC? | How do I get my ETH onto BNB Smart Chain?
+A: Use a trusted bridge or an exchange that supports both networks, and check the network before you send.
+
+Q: Are bridges safe? | Can bridges be hacked? | Is bridging risky?
+A: Bridges hold large amounts of funds and have been hacked before, so use well-known ones and move only what you need.
+
+Q: How do I move BNB to opBNB? | How do I bridge to opBNB? | How can I deposit BNB on opBNB?
+A: Use the official opBNB bridge to deposit BNB from BNB Smart Chain to opBNB.
+
+Q: Can I send BNB from BSC to Ethereum directly? | Can I send BSC tokens to an Ethereum wallet? | Can I send BNB to Ethereum?
+A: Not directly. They are different chains, so you need a bridge or an exchange to move funds between them.
+
+Q: What is a wrapped token? | What does wrapped mean in crypto? | What is wrapped ETH on BSC?
+A: A wrapped token represents an asset from another chain or form, like WBNB for BNB or bridged ETH on BSC.

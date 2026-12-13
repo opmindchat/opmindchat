@@ -1,0 +1,56 @@
+hey what exactly is a ledger nano || What is a Ledger?
+what's the trezor device everyone talks about || What is a Trezor?
+can i use phantom for eth or is it just sol || What is Phantom wallet?
+someone told me to try rabby instead of metamask, what is it || What is Rabby wallet?
+is coinbase wallet different from my normal coinbase account || What is Coinbase Wallet?
+what are those smart wallets with social recovery || What is a smart contract wallet?
+what does the .eth at the end of a wallet name mean || What is an ENS name?
+can i add someone elses address to my wallet just to watch it || What is a watch-only wallet?
+the site has a connect wallet button, what does that actually do || What does connect wallet mean?
+why do some popups ask me to sign but dont charge any fee || What is the difference between signing a message and sending a transaction?
+which wallet app is good for a total newbie || Which wallet should I use?
+dropped my ledger in water, is my crypto lost || What happens if I lose my hardware wallet?
+got a new laptop, how do i get my existing wallet on it || Can I import my wallet into another app?
+my history shows a transfer from an address that looks almost like my friends, what is that || What is address poisoning?
+what are these drainer scripts on fake websites || What is a wallet drainer?
+is it true a signature alone can let someone take my tokens || What is permit phishing?
+got a link on twitter to claim an airdrop, should i trust it || How do I spot a fake airdrop claim site?
+theres a token in my wallet with a website in its name, should i go there || Why did random tokens appear in my wallet?
+someone from metamask support dmed me on twitter || Someone messaged me saying they are support, is it real?
+what should i look at on etherscan before aping into a new token || How do I verify a token contract before buying?
+help someone has my keys and already took some coins || My wallet was hacked, what should I do?
+a guy on telegram says he can get back my stolen usdt for a fee || Can stolen crypto be recovered?
+how can i tell if a wallet app on the play store is fake || How do I make sure I download the real wallet app?
+the platform says i must pay 20% tax before i can take out my profit || A site wants a fee before I can withdraw, is it a scam?
+is google authenticator worth setting up on binance || Should I turn on two-factor authentication?
+why do i get insufficent funds when my balance isnt zero || What does insufficient funds for gas mean?
+my mint failed with the message execution reverted || What does execution reverted mean?
+keep getting nonce too low when i send from my wallet || What does nonce too low mean?
+tried to speed up my tx and got replacement transaction underpriced || What does replacement transaction underpriced mean?
+how do i stop a tx thats been pending for an hour || How do I cancel a pending transaction?
+what do from, to and value mean on a tx page || How do I read a transaction on a block explorer?
+support wants the hash of my transfer, where is it || What is a transaction hash?
+binance says waiting for 12 confirmations, what does that mean || What are confirmations?
+how to trade eth for usdc on a dex step by step || How do I swap tokens on a DEX?
+how do i put a new coin in metamask using its address || How do I add a custom token to my wallet?
+sent tokens to my trust wallet but the balance shows nothing || Why is my token not showing in my wallet?
+my transaction failed but i still lost the fee, why || Why did I pay gas for a failed transaction?
+what gas limit should i set if it ran out of gas || How do I fix an out of gas error?
+why does my swap fail every single time on pancake || Why does my swap keep failing?
+how do i get my eth off the exchange into my own wallet || How do I withdraw from an exchange to my wallet?
+what does artificial intelligence actually mean in simple words || What is AI?
+whats a large language model like the big chatbots || What is an LLM?
+whats a transformer neural net, the attention thing || What is a transformer?
+what does it mean when a model has billions of parameters || What are model weights?
+gpt is short for what || What does GPT stand for?
+can an ai bot have its own wallet and do stuff by itself || What is an AI agent?
+what does it mean for an ai to live on chain || What is on-chain AI?
+whats the point of putting a model on a blockchain instead of aws || Why run AI on a blockchain?
+can you check online for me || Can you browse the internet?
+do you remember what i asked a minute ago || Do you remember our conversation?
+does talking to you make you smarter || Can you learn from me?
+is opmind also on base and ethereum or only bsc || Where do you run?
+is it possible for a dapp im building to query opmind onchain || Can other apps or contracts use you?
+are your replies written by someone beforehand || Who wrote your answers?
+how can i check myself that the answer comes from the contract || How can I verify that you run on chain?
+which texts did they use to teach you || How were you trained?

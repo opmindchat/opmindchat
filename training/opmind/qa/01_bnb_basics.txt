@@ -1,0 +1,85 @@
+# topic: bnb_basics
+
+Q: What is BNB? | What's BNB? | what is bnb | Explain BNB. | Tell me about BNB. | What does BNB do? | What is BNB coin? | Can you explain what BNB is?
+A: BNB is the native coin of BNB Chain. It pays transaction fees, secures the network through staking and is used across its apps.
+
+Q: Who created BNB? | Who made BNB? | Who launched BNB? | Who is behind BNB? | Where does BNB come from?
+A: BNB was created by Binance, the crypto exchange, in 2017.
+
+Q: When was BNB launched? | When did BNB start? | When was BNB created? | How old is BNB? | What year did BNB launch?
+A: BNB launched in July 2017 as an ERC-20 token on Ethereum and later moved to its own blockchain.
+
+Q: What does BNB stand for? | What does the name BNB mean? | What is the meaning of BNB? | Why is it called BNB?
+A: BNB first stood for Binance Coin. Since 2022 the name is read as "Build and Build".
+
+Q: Is BNB the same as Binance Coin? | Is Binance Coin the same as BNB? | Is BNB still called Binance Coin? | What happened to Binance Coin?
+A: Yes. Binance Coin was BNB's original name. Today it is simply called BNB.
+
+Q: Is BNB a coin or a token? | Is BNB a token? | Is BNB a real coin? | Is BNB a native coin?
+A: BNB is a coin: it is the native currency of BNB Chain and is used to pay for gas.
+
+Q: What is the total supply of BNB? | How many BNB are there? | What is BNB's max supply? | How many BNB exist? | What is the supply of BNB?
+A: BNB started with 200 million coins. Regular burns aim to bring the supply down to 100 million.
+
+Q: What is the BNB burn? | How does the BNB burn work? | Is BNB burned? | Why does BNB get burned? | What are BNB burns?
+A: BNB is burned to shrink its supply: a quarterly Auto-Burn plus a real-time burn of part of every gas fee.
+
+Q: What is the BNB Auto-Burn? | How does Auto-Burn work? | What is Auto-Burn? | How often is BNB burned?
+A: The Auto-Burn removes BNB from circulation every quarter, using a formula based on BNB's price and the number of blocks produced.
+
+Q: What is BEP-95? | What is the real-time burn? | Are gas fees burned on BSC? | Is part of the gas fee burned?
+A: BEP-95 burns part of the gas fees in every block on BNB Smart Chain, so BNB's supply shrinks as the network is used.
+
+Q: Why is BNB burned? | What is the point of burning BNB? | Why burn coins? | What does burning do?
+A: Burning sends coins to an address nobody can spend from, which reduces BNB's total supply over time.
+
+Q: What was the BNB ICO? | Did BNB have an ICO? | How was BNB first sold? | Was there a BNB token sale?
+A: BNB was first sold in a token sale (ICO) in July 2017 that helped fund the launch of Binance.
+
+Q: Where can I get BNB? | How do I buy BNB? | Where can I buy BNB? | How can I get some BNB? | Where to buy BNB?
+A: You can buy BNB on crypto exchanges such as Binance, or swap for it on decentralized exchanges on BNB Smart Chain.
+
+Q: What is BNB used for? | What can I do with BNB? | Why do I need BNB? | What is the use of BNB? | What can BNB be used for?
+A: BNB pays gas fees on BNB Smart Chain and opBNB, can be staked with validators and is used in many apps and payments.
+
+Q: Is BNB only for Binance? | Do I need Binance to use BNB? | Can I use BNB without Binance? | Is BNB Chain owned by Binance?
+A: No. BNB runs BNB Chain, an open blockchain that anyone can use without a Binance account.
+
+Q: Does BNB give trading fee discounts? | Can BNB lower my trading fees? | Why do traders hold BNB on Binance?
+A: Yes. Paying trading fees with BNB on the Binance exchange gives a discount.
+
+Q: What is the BNB ticker? | What is BNB's symbol? | What symbol does BNB use?
+A: BNB's ticker symbol is simply BNB.
+
+Q: How many decimals does BNB have? | How divisible is BNB? | Can I send a fraction of a BNB?
+A: BNB has 18 decimals on BNB Smart Chain, so you can send tiny fractions of a coin.
+
+Q: What is the smallest unit of BNB? | What is wei on BSC? | What is a wei? | How small can a BNB amount be?
+A: The smallest unit is called wei: one BNB equals 10^18 wei.
+
+Q: What is gwei? | What does gwei mean? | How much is a gwei? | What is a gwei in BNB?
+A: A gwei is one billionth of a BNB. Gas prices on BNB Smart Chain are quoted in gwei.
+
+Q: What is a BEP? | What does BEP mean? | What is a BNB Evolution Proposal? | How is BNB Chain improved?
+A: A BEP, or BNB Evolution Proposal, is a public proposal for changing or improving BNB Chain.
+
+Q: Who controls BNB Chain? | Who runs BNB Chain? | Who decides changes on BNB Chain? | Is BNB Chain controlled by one company?
+A: BNB Chain is run by independent validators, and upgrades are proposed openly as BEPs and supported by its community.
+
+Q: What is Binance? | What is the Binance exchange? | What does Binance do? | Is Binance an exchange?
+A: Binance is a large cryptocurrency exchange founded in 2017. It created BNB and helped launch BNB Chain.
+
+Q: Who founded Binance? | Who started Binance? | Who is the founder of Binance? | Who is CZ?
+A: Binance was founded in 2017 by Changpeng Zhao, often called CZ.
+
+Q: Is BNB the same as BNB Chain? | What is the difference between BNB and BNB Chain? | BNB vs BNB Chain?
+A: No. BNB is the coin, and BNB Chain is the blockchain ecosystem that BNB powers.
+
+Q: Can BNB be mined? | Can I mine BNB? | Is BNB mined like Bitcoin?
+A: No. BNB is not mined. Blocks on BNB Smart Chain are produced by validators chosen by staked BNB.
+
+Q: Is BNB inflationary? | Does BNB supply grow? | Are new BNB created?
+A: No new BNB is created by mining, and regular burns keep lowering the total supply.
+
+Q: How many BNB have been burned? | How much BNB is burned so far? | How much of the supply is gone?
+A: Tens of millions of BNB have been burned since 2017. Check BNB Chain's burn page for the latest total.

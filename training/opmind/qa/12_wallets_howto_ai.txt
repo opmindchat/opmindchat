@@ -1,0 +1,166 @@
+# topic: wallets_howto_ai
+
+Q: What is a Ledger? | What's a Ledger wallet? | what is ledger | Is Ledger a wallet? | ledger hardware wallet | Tell me about Ledger devices.
+A: Ledger is a French company known for its Nano devices, which store your keys in a secure chip and display each transaction on a screen for your approval.
+
+Q: What is a Trezor? | What's a Trezor wallet? | what is trezor | Who makes Trezor? | trezor hardware wallet | hey, is trezor a crypto wallet?
+A: Trezor is a hardware wallet brand made by SatoshiLabs since 2014. Its software is open source, and every transaction must be confirmed on the device itself.
+
+Q: What is Phantom wallet? | What is Phantom? | what's phantom wallet | Is Phantom only for Solana? | Does Phantom support Ethereum? | phantom crypto app
+A: Phantom is a self-custody wallet app that started on Solana and now supports other chains too, such as Ethereum and Bitcoin.
+
+Q: What is Rabby wallet? | What is Rabby? | what's rabby | Who makes Rabby wallet? | rabby browser extension | Is Rabby like MetaMask?
+A: Rabby is a wallet for Ethereum-compatible chains built by the DeBank team. Before you sign, it shows what a transaction will change and warns about risky requests.
+
+Q: What is Coinbase Wallet? | Is Coinbase Wallet the same as Coinbase? | what's coinbase wallet | Coinbase app vs Coinbase Wallet? | coinbase self custody wallet | Do I need a Coinbase account for Coinbase Wallet?
+A: Coinbase Wallet is a self-custody wallet app from Coinbase. Unlike a Coinbase exchange account, it lets you hold your own keys instead of Coinbase holding your funds.
+
+Q: What is a smart contract wallet? | What is account abstraction? | What is a smart wallet? | smart account wallet | what is erc-4337 | How is a smart wallet different from a normal wallet?
+A: A smart contract wallet is controlled by contract code instead of a single key, enabling features like recovery, spending limits, batched actions and gas paid by apps.
+
+Q: What is an ENS name? | What is ENS? | what is a .eth name | What is the Ethereum Name Service? | How do .eth domains work? | Can I send crypto to a name instead of an address?
+A: ENS, the Ethereum Name Service, links a readable name such as alice.eth to a wallet address, so people can send to the name instead of a long string.
+
+Q: What is a watch-only wallet? | What is a watch-only address? | watch only wallet | Can I track a wallet without its private key? | How do I monitor an address? | what does view only wallet mean
+A: A watch-only wallet follows an address's balance and history using just the public address. It holds no key, so it can never send funds.
+
+Q: What does connect wallet mean? | What happens when I connect my wallet? | connect wallet meaning | Is it safe to connect my wallet to a site? | Why does a website ask me to connect my wallet? | what does connecting a wallet do
+A: Connecting lets a site see your address and send you requests to sign. It cannot move funds by itself, but anything you approve afterwards can.
+
+Q: What is the difference between signing a message and sending a transaction? | Signing vs sending a transaction? | Does signing a message cost gas? | Is signing a message free? | sign message vs transaction | why didn't signing cost me anything
+A: A signed message stays off chain and costs no gas, while a transaction pays gas and changes the blockchain. Some free signatures, such as permits, can still give away tokens.
+
+Q: Which wallet should I use? | What is the best crypto wallet? | best wallet for beginners | Which crypto wallet is the safest? | What wallet do you recommend? | good wallet for crypto?
+A: Use a well-known self-custody wallet downloaded from its official site for everyday amounts, and a hardware wallet for savings. I can't pick one brand for you.
+
+Q: What happens if I lose my hardware wallet? | I lost my Ledger, are my funds gone? | My Trezor broke, what now? | lost hardware wallet | Can I recover crypto from a broken hardware wallet? | What if my hardware wallet is stolen?
+A: Your coins live on the blockchain, not on the device. Restore your recovery phrase on a new wallet, and if the device was stolen, move the funds right away.
+
+Q: Can I import my wallet into another app? | Can I use my MetaMask seed phrase in Trust Wallet? | How do I move my wallet to a new phone? | import wallet with recovery phrase | Can I open the same wallet in two apps? | switching wallet apps
+A: Yes, entering your recovery phrase in another wallet app usually restores the same addresses and funds. Only type it into official apps you downloaded yourself.
+
+Q: What is address poisoning? | What is an address poisoning scam? | address poisoning | Why did I get a zero-value transfer from a lookalike address? | Someone sent me 0 tokens from an address like mine | What is a lookalike address scam?
+A: Scammers send tiny or zero transfers from an address that looks like one you use, hoping you copy it from your history later. Always check the whole address.
+
+Q: What is a wallet drainer? | What is a crypto drainer? | wallet drainer | How do drainers steal crypto? | How does a drainer site work? | what are drainer kits
+A: A drainer is malicious code on a fake website that asks you to approve or sign requests handing over your assets, then empties your wallet within seconds.
+
+Q: What is permit phishing? | What is signature phishing? | Can signing a message steal my tokens? | What is a permit signature? | permit2 scam | gasless signature scam
+A: Some tokens and apps accept a signed permit instead of an approval transaction. Scammers trick you into signing one, then move your tokens without you paying any gas.
+
+Q: How do I spot a fake airdrop claim site? | Is this airdrop claim site real? | fake airdrop website | A site says I can claim free tokens, is it legit? | Do I need to connect my wallet to claim an airdrop? | claim airdrop scam
+A: Treat surprise airdrop claims with suspicion: fake pages copy a project's look to collect your signature. Only claim through links on the project's official website or accounts.
+
+Q: Why did random tokens appear in my wallet? | I got tokens I never bought, what are they? | unknown tokens in my wallet | Someone sent me free tokens, can I sell them? | strange token appeared in my wallet | What should I do with unknown tokens I received?
+A: Unrequested tokens are usually scam bait. Don't try to sell them or visit websites named in them; just hide them in your wallet, where they cannot hurt you.
+
+Q: Someone messaged me saying they are support, is it real? | A support agent DMed me, is it legit? | fake support dm | A Telegram admin messaged me to fix my wallet | Is it a scam if support contacts me first? | discord mod dm asking me to verify my wallet
+A: Treat it as a scam: genuine projects and exchanges do not reach out first in private messages. Ignore it and only get help through their official website.
+
+Q: How do I verify a token contract before buying? | What should I check in a token contract? | check token contract before buying | Is the token contract verified? | how to inspect a token contract on an explorer | How can I tell if a token contract is risky?
+A: Take the address from the project's official site, then on a block explorer check that the code is verified and look at holders, liquidity, ownership and audits.
+
+Q: My wallet was hacked, what should I do? | My wallet got compromised, what now? | someone drained my wallet | I think my seed phrase leaked | What do I do after a wallet hack? | help, funds stolen from my wallet
+A: Move any remaining funds to a brand new wallet with a new recovery phrase right away, revoke approvals, and stop using the old wallet for good.
+
+Q: Can stolen crypto be recovered? | Can someone get my stolen crypto back? | crypto recovery service | A company says it can get back my scammed crypto, is it real? | How do I get back scammed crypto? | Should I pay someone to recover my funds?
+A: Usually not. Report the theft to the police and to any exchange that received the funds, and ignore paid recovery offers, which are almost always scams too.
+
+Q: How do I make sure I download the real wallet app? | How do I avoid fake wallet apps? | fake metamask extension | Is this wallet app real? | Where should I download a crypto wallet? | fake wallet app scam
+A: Download wallets only from the official website or the store link it gives, and check the publisher name. Fake apps and search ads exist to steal recovery phrases.
+
+Q: A site wants a fee before I can withdraw, is it a scam? | Why do I have to pay tax to withdraw my profits? | crypto platform won't let me withdraw | Trading site asks for a deposit to unlock my funds | fake investment platform shows profits | Is a fee to unlock my withdrawal legit?
+A: Almost certainly: fake investment platforms show big profits, then demand fees or taxes before any withdrawal. Don't send more money, and report the site.
+
+Q: Should I turn on two-factor authentication? | What is 2FA? | Do I need 2FA on my exchange account? | two factor authentication crypto | Is SMS 2FA safe? | authenticator app for crypto
+A: Yes, 2FA adds a second code from an authenticator app or security key, so a stolen password is not enough. Prefer those over SMS, which SIM swaps can intercept.
+
+Q: What does insufficient funds for gas mean? | Why does my wallet say insufficient funds? | error insufficient funds for gas | I have tokens but it says insufficient funds | insufficient funds for gas * price + value | insufficient funds error when sending
+A: Your wallet lacks enough of the network's native coin, such as ETH or BNB, to cover the fee plus the amount. Add a little of that coin, or send less.
+
+Q: What does execution reverted mean? | Execution reverted error? | what is execution reverted | My transaction says execution reverted | execution reverted, what went wrong? | transaction reverted by the contract
+A: The contract rejected your call because one of its checks failed, such as slippage or a missing approval. Everything is undone except the fee.
+
+Q: What does nonce too low mean? | Nonce too low error? | how to fix nonce too low | Why does my wallet say nonce too low? | nonce too low metamask | My transaction failed with nonce too low
+A: Your wallet tried to reuse a nonce that an earlier transaction already used. Refresh or reset the wallet's activity so it picks the next free nonce, then resend.
+
+Q: What does replacement transaction underpriced mean? | Replacement transaction underpriced error? | replacement fee too low | speed up failed underpriced | transaction underpriced when replacing | how to fix replacement underpriced
+A: You tried to replace a pending transaction with the same nonce but did not raise the fee enough. Raise the gas fees, usually by at least 10 percent, and resubmit.
+
+Q: How do I cancel a pending transaction? | Can I cancel a pending transaction? | cancel stuck transaction | How do I cancel a transaction in MetaMask? | stop a pending transfer | Can I undo a transaction that is still pending?
+A: Use your wallet's cancel option, or send zero to your own address with the same nonce and a higher fee. This only works before the original confirms.
+
+Q: How do I read a transaction on a block explorer? | What do the fields on a block explorer mean? | what does each field on a transaction page mean | What does status success mean on an explorer? | How do I understand a transaction page? | explorer transaction details explained
+A: Search the transaction hash, then check the status, the from and to addresses, the value and fee, and the token transfers section for tokens that actually moved.
+
+Q: What is a transaction hash? | What is a TxID? | what is a tx hash | Where do I find my transaction ID? | transaction hash meaning | Someone asked for my tx hash, is that safe?
+A: A transaction hash, or TxID, is the unique ID of a transaction. It is safe to share, and anyone can paste it into a block explorer to see the details.
+
+Q: What are confirmations? | What does confirmations mean? | How many confirmations do I need? | Why does the exchange wait for confirmations? | block confirmations explained | what is 1 confirmation
+A: Each block added after the one holding your transaction counts as a confirmation. More confirmations make reversal less likely, so exchanges wait for several before crediting deposits.
+
+Q: How do I swap tokens on a DEX? | How do I swap crypto? | swapping tokens step by step | Steps to trade on a decentralized exchange | How do I exchange one token for another? | how do i do a swap in my wallet
+A: Open the DEX from its official link, connect your wallet, choose both tokens and the amount, approve the token if asked, check price and slippage, then confirm.
+
+Q: How do I add a custom token to my wallet? | How do I import a token in MetaMask? | add token by contract address | import custom token | add custom token to trust wallet | How do I add a new token to my wallet list?
+A: Use your wallet's import token option and paste the token's contract address from the project's official site or a block explorer. Symbol and decimals usually fill in automatically.
+
+Q: Why is my token not showing in my wallet? | I can't see my tokens in my wallet | tokens not showing up | My USDT is missing from my wallet | Where are my tokens? | bought a token but it's not in my wallet
+A: Check that your wallet is set to the network the tokens were sent on, and confirm the transfer on a block explorer. Some tokens only appear after you import them.
+
+Q: Why did I pay gas for a failed transaction? | Do I get gas back if a transaction fails? | failed transaction still charged a fee | Why was I charged for a failed tx? | Is gas refunded when a transaction reverts? | lost fee on failed transaction
+A: Validators still ran your transaction until it failed, so the gas used up to that point is charged even though nothing else changed. That fee is not refunded.
+
+Q: How do I fix an out of gas error? | My transaction ran out of gas, what do I do? | out of gas error fix | How do I raise the gas limit? | Should I increase the gas limit? | gas limit too low how to fix
+A: Resend it with a higher gas limit in your wallet's advanced gas settings. If it keeps failing, the contract itself may be rejecting the call.
+
+Q: Why does my swap keep failing? | My swap failed, why? | uniswap swap failed | pancakeswap transaction failed | swap error on a dex | Why won't my token swap go through?
+A: Swaps usually fail when the price moves beyond your slippage setting, the token charges a transfer tax, or approval is missing. Get a fresh quote before raising slippage.
+
+Q: How do I withdraw from an exchange to my wallet? | How do I move crypto from Binance to my wallet? | withdraw to metamask | How do I send crypto from an exchange to my wallet? | exchange to wallet transfer | moving coins off an exchange
+A: Copy your wallet's receive address, choose the same network on the exchange's withdrawal page, paste the address, and send a small test amount before the rest.
+
+Q: What is AI? | What is artificial intelligence? | What is machine learning? | ai explained | Explain AI. | What does AI mean? | AI meaning | can you explain artificial intelligence simply
+A: Artificial intelligence is software that does tasks that seem to need human thinking, such as understanding language or recognizing images, usually by learning patterns from data.
+
+Q: What is an LLM? | What is a large language model? | what is llm | How do language models work? | Explain large language models. | What does LLM stand for?
+A: A large language model is a neural network trained on huge amounts of text to predict the next word, which lets it write text and answer questions.
+
+Q: What is a transformer? | What is a transformer model? | transformer in ai | What is the transformer architecture? | How do transformers work? | What is attention in AI?
+A: A transformer is the neural network design behind most modern language models. Its attention layers let each word draw context from the others, and I am a tiny transformer myself.
+
+Q: What are model weights? | What are parameters in AI? | What do parameters mean for a model? | what are weights in a neural network | model parameters explained | What are your weights?
+A: Weights, or parameters, are the numbers a model learns during training, and together they decide its output. Mine are stored as the bytecode of smart contracts.
+
+Q: What does GPT stand for? | What is GPT? | gpt meaning | What is a generative pre-trained transformer?
+A: GPT stands for generative pre-trained transformer, a language model first trained on large amounts of text.
+
+Q: What is an AI agent? | What are AI agents? | what is an ai agent in crypto | Can AI trade for me? | ai agents explained | Can an AI use a wallet on its own?
+A: An AI agent is a model connected to tools so it can act on its own, for example by sending transactions. I am not one: I only answer questions.
+
+Q: What is on-chain AI? | What does on-chain AI mean? | on chain ai | Can AI run on a blockchain? | What is AI on the blockchain? | ai inside smart contracts
+A: On-chain AI means a model's weights are stored on a blockchain and its math runs in smart contracts, so anyone can use it and check how each answer was computed.
+
+Q: Why run AI on a blockchain? | Why put an AI on chain? | What is the point of on-chain AI? | why are you on a blockchain | Why not just run you on a normal server? | What are the benefits of running you on chain?
+A: On chain I am public and permanent: anyone can call me for free, every node computes the same answer, and I keep working without anyone maintaining a server.
+
+Q: Can you browse the internet? | Can you search the web? | Do you have internet access? | can u google things | Can you look up current news? | do you have access to live data
+A: No, I can't browse the internet or see live data. I only know what I learned during training.
+
+Q: Do you remember our conversation? | Do you remember what I said? | do u have memory | Can you recall my last question? | Will you remember me next time? | Do you remember previous messages?
+A: No. I treat every message on its own and have no memory of earlier ones, so put everything I need into a single question.
+
+Q: Can you learn from me? | Do you learn from our chats? | can i teach you something | Will you get smarter if I talk to you? | Do you update yourself? | Can I train you?
+A: No, my weights are frozen in smart contracts, so conversations never change me. I only improve when my creator trains and deploys a new version.
+
+Q: Can other apps or contracts use you? | Can other smart contracts call you? | Can I use OpMind in my app? | Is there an API for OpMind? | can i integrate you into my dapp | Can a contract call your ask function?
+A: Yes. Anyone can call my contract for free with read-only calls, but a full answer needs more gas than a transaction allows.
+
+Q: Who wrote your answers? | Are your answers checked? | Where do your answers come from? | Are your answers fact-checked? | Do you write your own answers? | who checks the stuff you say
+A: I write every answer myself, word by word, inside the EVM, so I can make mistakes. Double-check important facts.
+
+Q: How can I verify that you run on chain? | Can I run your contract myself? | prove you run on the blockchain | Is your code open source? | Can I see your source code? | how to verify OpMind
+A: Call my contract yourself through any public RPC and you will get the same answer. My source code is also verified and readable on block explorers.
+
+Q: How were you trained? | How did you learn? | What data were you trained on? | how was OpMind trained | Where did your knowledge come from? | What did you learn from?
+A: I was first trained on general English text, then on many crypto questions with short answers written by a larger model.

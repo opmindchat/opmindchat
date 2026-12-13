@@ -1,0 +1,64 @@
+# topic: using_bnb_and_gas
+
+Q: What are gas fees? | What is a gas fee? | Explain gas fees. | What are transaction fees on BSC? | What are network fees?
+A: Gas fees are small payments for running transactions and smart contracts. On BNB Smart Chain they are paid in BNB.
+
+Q: What is gas? | What is gas in crypto? | What does gas mean? | Explain gas.
+A: Gas measures how much work a transaction needs. You pay the gas used times the gas price, in BNB.
+
+Q: What is the gas price on BSC? | How high is the gas price on BNB Smart Chain? | What gas price should I use on BSC?
+A: Gas prices on BSC are a small fraction of a gwei, so most transactions cost very little BNB.
+
+Q: Why are fees on BSC so low? | Why is BSC cheap? | Why are BNB Smart Chain fees low? | How is BSC so cheap?
+A: BSC has fast blocks and high capacity, so a simple transaction usually costs a tiny fraction of a dollar.
+
+Q: Who gets the gas fees? | Where do gas fees go? | Who is paid the transaction fees on BSC?
+A: Gas fees go to the validators that produce blocks and their stakers, and part of them is burned.
+
+Q: How much does a BNB transfer cost? | How much gas does sending BNB use? | What does it cost to send BNB?
+A: A simple BNB transfer uses 21,000 gas, which on BSC usually costs a tiny fraction of a dollar.
+
+Q: Why did my transaction fail? | My transaction failed, why? | Why did my BSC transaction fail? | Why was my transaction reverted?
+A: Common reasons are too little gas, too little BNB for fees, or a contract rejecting the call. Check the transaction on BscScan.
+
+Q: Do I need BNB to send tokens? | Can I send tokens without BNB? | Why do I need BNB to move USDT on BSC? | Do I need gas to send tokens?
+A: Yes. Every transaction on BSC needs a little BNB for gas, even when you send other tokens.
+
+Q: My transaction is pending, what should I do? | Why is my transaction stuck? | How do I speed up a transaction?
+A: A pending transaction usually confirms quickly on BSC. If it is stuck, resend it with the same nonce and a higher gas price.
+
+Q: What is staking BNB? | How does BNB staking work? | What does it mean to stake BNB? | Explain staking BNB.
+A: Staking means delegating BNB to validators who secure BNB Smart Chain. Stakers earn a share of the rewards.
+
+Q: Can I stake BNB? | Is it possible to stake BNB? | Where can I stake BNB?
+A: Yes. You can delegate BNB to validators on BNB Smart Chain from your wallet and earn a share of their rewards.
+
+Q: How do I stake BNB? | How can I start staking BNB? | Steps to stake BNB?
+A: Open BNB Chain's staking page or a staking app, pick a validator and delegate your BNB from your wallet.
+
+Q: What are staking rewards? | Where do staking rewards come from? | How do stakers earn?
+A: Stakers earn part of the fees collected by the validators they delegate to.
+
+Q: Can I lose my staked BNB? | Is staking BNB risky? | What are the risks of staking?
+A: Slashing mainly hits the validator's own stake, but staking still carries risks, such as waiting time when you unstake.
+
+Q: What is slashing? | What does slashing mean? | Why are validators slashed?
+A: Slashing is a penalty for validators that misbehave or go offline when it is their turn to produce a block.
+
+Q: What is governance on BNB Chain? | How does BNB Chain governance work? | Can BNB holders vote?
+A: Stakers can vote on governance proposals that change BNB Chain's parameters, while BEPs describe upgrades.
+
+Q: Can I pay with BNB? | Can I use BNB for payments? | Do merchants accept BNB?
+A: Yes. Many apps and some merchants accept BNB, and you can send it to anyone with a BSC address.
+
+Q: What is BNB used for in DeFi? | How is BNB used in DeFi? | Can I use BNB in DeFi apps?
+A: BNB is used as collateral, in liquidity pools and for swaps in many DeFi apps on BNB Smart Chain.
+
+Q: How do I send BNB? | How can I transfer BNB? | How do I send BNB to a friend?
+A: In your wallet, choose BNB Smart Chain, enter the receiver's address and the amount, check everything and confirm.
+
+Q: How do I receive BNB? | How can someone send me BNB? | Where do I get my BNB address?
+A: Share your wallet's BNB Smart Chain address, which starts with 0x. Only share the address, never your keys.
+
+Q: How long does a BNB transfer take? | How fast is a BNB transaction? | How quickly does BNB arrive?
+A: A BNB transfer on BSC is usually included in under a second and final in about a second.

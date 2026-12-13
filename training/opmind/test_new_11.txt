@@ -1,0 +1,57 @@
+hey whats the deal with uniswap, is it like an exchange? || What is Uniswap?
+can someone explain aave to me in simple words || What is Aave?
+why do ppl swap their stablecoins on curve || What is Curve Finance?
+how can i stake my coins and still be able to use them || What is liquid staking?
+i got steth after staking my eth, what is that token || What is Lido?
+restaking eth for extra yield, how does that even work || What is restaking?
+a stablecoin with real cash reserves behind it, what type is that || What is a fiat-backed stablecoin?
+stablecoins that use eth as collateral, explain pls || What is a crypto-backed stablecoin?
+what about stablecoins that use code instead of reserves || What is an algorithmic stablecoin?
+tell me about tethers usdt coin || What is USDT?
+explain usd coin by circle please || What is USDC?
+where does dai come from || What is DAI?
+usdc fell to 0.97 for a bit, why does that happen || What is a stablecoin depeg?
+is there a tool that finds the best swap price across all the dexes || What is a DEX aggregator?
+what does eth/usdc mean on an exchange || What is a trading pair?
+what does the volume number on coin charts mean || What is trading volume?
+is buying bitcoin on spot the same as owning it || What is spot trading?
+i want to buy instantly at whatever the price is, which order type is that || What is a market order?
+how do i buy only when the price drops to my number || What is a limit order?
+what is the list of buy and sell orders on binance called || What is an order book?
+what does a wide spread mean || What is the spread in trading?
+whats 50x on futures, is it borrowed money? || What is leverage in crypto trading?
+my long got closed automatically and i lost my margin, why || What is liquidation in crypto?
+futures with no expiry date, how do those work || What are perpetual futures?
+why do i keep getting charged every few hours on my futures position || What is a funding rate?
+whats the difference between longing and shorting || What do long and short mean in trading?
+how do i automaticaly sell if the price drops too much || What is a stop-loss order?
+why do people call it a bull market when prices go up || What is a bull market?
+what does bear szn mean || What is a bear market?
+can i get bitcoin exposure in my normal stock account through an etf || What is a crypto ETF?
+one pool says 5% apy and another says apr, whats the difference || What is the difference between APY and APR?
+what do people mean by a projects token economy || What is tokenomics?
+is there a limit to how many coins can ever be made || What is max supply?
+market cap is low but fdv is huge, what does that mean || What is fully diluted valuation?
+why cant the team sell their tokens right away || What is token vesting?
+lots of tokens unlocking next week, what does that mean || What is a token unlock?
+what does hodl stand for || What does HODL mean?
+i keep feeling fomo when coins pump, what is that || What does FOMO mean?
+people keep calling bad news fud, what does that mean || What does FUD mean?
+everyone in the chat says dyor, what is that || What does DYOR mean?
+what is ath on crypto charts || What does ATH mean?
+someone moved 10000 btc in one go, are they a whale? || What is a crypto whale?
+my friend said he got totally rekt yesterday || What does rekt mean?
+is being a degen a bad thing || What is a degen in crypto?
+everyone on crypto twitter keeps saying wagmi || What does WAGMI mean?
+my token dropped 90% and people call me a bagholder || What is a bag holder?
+they say this coin will moon soon, what do they mean || What does moon mean in crypto?
+saw someone say they aped their whole bag, meaning? || What does ape in mean?
+are all coins besides bitcoin called alts || What is an altcoin?
+telegram group says everyone buy at 3pm then sell, is that a scam || What is a pump and dump?
+i can buy this token but every sell fails, is it a honeypot || What is a honeypot token?
+this token takes 12% every time i sell, why || What is a token tax?
+how does buying a token before it launches work || What is a token presale?
+token launched with no presale and no team allocation, whats that called || What is a fair launch?
+dev says liquidity is locked for a year, what does that mean || What is locked liquidity?
+contract ownership is renounced, does that mean the dev cant change anything || What does renounced ownership mean?
+bots keep sandwiching my swaps, how do i stop that || How can I avoid sandwich attacks?

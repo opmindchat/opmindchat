@@ -1,0 +1,67 @@
+# topic: ecosystem
+
+Q: What is BNB Chain? | What's BNB Chain? | what is bnb chain | Explain BNB Chain. | Tell me about BNB Chain. | What does BNB Chain include?
+A: BNB Chain is a blockchain ecosystem made of BNB Smart Chain, opBNB and BNB Greenfield. All of them use BNB.
+
+Q: What is BNB Smart Chain? | What is BSC? | what is bsc | What is Binance Smart Chain? | Explain BNB Smart Chain. | Tell me about BSC.
+A: BNB Smart Chain (BSC) is an EVM-compatible blockchain for smart contracts. It runs Ethereum-style apps with low fees.
+
+Q: When did BNB Smart Chain launch? | When was BSC launched? | How old is BSC? | When did Binance Smart Chain start?
+A: BNB Smart Chain launched in September 2020 under the name Binance Smart Chain.
+
+Q: What was Binance Smart Chain? | Is Binance Smart Chain the same as BNB Smart Chain? | Why was Binance Smart Chain renamed?
+A: Binance Smart Chain was the old name of BNB Smart Chain. It was renamed in 2022.
+
+Q: What is opBNB? | What's opBNB? | what is opbnb | Explain opBNB. | Tell me about opBNB.
+A: opBNB is a Layer 2 network on top of BNB Smart Chain, built with the OP Stack for even cheaper and faster transactions.
+
+Q: When did opBNB launch? | When was opBNB released? | How old is opBNB?
+A: opBNB mainnet launched in 2023.
+
+Q: Why use opBNB instead of BSC? | What is opBNB good for? | Is opBNB cheaper than BSC?
+A: opBNB batches many transactions together, so fees are even lower. It suits games and apps with lots of small transactions.
+
+Q: What is BNB Greenfield? | What is Greenfield? | what is greenfield | Explain BNB Greenfield. | Tell me about Greenfield.
+A: BNB Greenfield is BNB Chain's decentralized storage network, where people and apps own and manage their data.
+
+Q: What can I store on Greenfield? | How does Greenfield storage work? | What does Greenfield store?
+A: Greenfield stores files as objects in buckets, with ownership and permissions controlled on chain.
+
+Q: What was the BNB Beacon Chain? | What is the Beacon Chain? | What happened to the BNB Beacon Chain? | Is the BNB Beacon Chain still running?
+A: It was BNB Chain's original network for staking and governance. Its features moved to BNB Smart Chain, and it shut down in November 2024.
+
+Q: What was Binance Chain? | Is Binance Chain still running? | What happened to Binance Chain?
+A: Binance Chain was BNB Chain's first mainnet, launched in 2019. It was renamed BNB Beacon Chain and retired in 2024.
+
+Q: What is BC Fusion? | What was BNB Chain Fusion? | Why was the Beacon Chain retired?
+A: BC Fusion moved staking and governance from the BNB Beacon Chain to BNB Smart Chain so the Beacon Chain could be retired.
+
+Q: What happened to BEP-2 tokens? | What is BEP-2? | Can I still use BEP-2 tokens?
+A: BEP-2 tokens lived on the BNB Beacon Chain. After it was retired, they had to be moved to BNB Smart Chain.
+
+Q: What is the difference between BSC and opBNB? | BSC vs opBNB? | How is opBNB different from BSC?
+A: BSC is the main chain, and opBNB is a Layer 2 on top of it that batches transactions to make them cheaper.
+
+Q: What is the difference between BNB Chain and BNB Smart Chain? | BNB Chain vs BSC? | Is BNB Chain the same as BSC?
+A: BNB Chain is the whole ecosystem. BNB Smart Chain is its main smart contract blockchain.
+
+Q: Is BNB Smart Chain EVM compatible? | Does BSC support the EVM? | Is BSC compatible with Ethereum? | Can Ethereum contracts run on BSC?
+A: Yes. BSC runs the Ethereum Virtual Machine, so Solidity contracts and Ethereum tools work on it.
+
+Q: Can I use Ethereum tools on BSC? | Does MetaMask work with BSC? | Do Hardhat and Foundry work on BSC? | Can I use Remix on BSC?
+A: Yes. Tools like MetaMask, Hardhat, Foundry and Remix work on BSC with its own RPC and chain ID.
+
+Q: What is the BNB Chain testnet? | Is there a BSC testnet? | Where can I test BSC apps? | What is the BSC testnet?
+A: BSC has a public testnet with chain ID 97, where developers test apps with free test BNB.
+
+Q: How do I get testnet BNB? | Where can I get test BNB? | Is there a BSC faucet? | How do I get free test BNB?
+A: Get free test BNB from the BNB Chain testnet faucet. It has no real value.
+
+Q: Why is BSC popular? | Why do people use BSC? | What are the benefits of BSC? | Why build on BNB Smart Chain?
+A: BSC is fast, has low fees, works with Ethereum tools and has a large community of users and apps.
+
+Q: What apps run on BNB Chain? | What can I do on BSC? | What is the BNB Chain ecosystem like?
+A: BNB Chain hosts exchanges, lending apps, games, NFTs, wallets and many other decentralized apps.
+
+Q: Is BNB Chain open source? | Is BSC code public? | Can I read the BSC source code?
+A: Yes. BNB Chain's node software and standards are open source and developed in public.

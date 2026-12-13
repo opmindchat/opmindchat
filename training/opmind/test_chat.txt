@@ -1,0 +1,45 @@
+hi who are u || Who are you?
+who made u || Who made you?
+what can u do || What do you know?
+how r u || How are you?
+r u an ai || Are you ChatGPT?
+what is ur name || Who are you?
+hey who r u || Who are you?
+yo what r u || Who are you?
+u a bot? || Are you ChatGPT?
+r u chatgpt || Are you ChatGPT?
+who built u || Who made you?
+where do u run || Where do you run?
+r u on chain || Are you on chain?
+how do u work || How do you work?
+is it free to ask u || Is it free to ask you?
+how big r u || How big are you?
+can u make mistakes || Can you make mistakes?
+do u save my questions || Do you store my questions?
+can u send bnb for me || Can you send transactions?
+thx bro || Thank you
+ty || Thank you
+cya || Bye
+hi there || Hi
+hey wats bnb || What is BNB?
+wat is opbnb || What is opBNB?
+pls explain bsc || What is BNB Smart Chain?
+how do i stake bnb pls || How do I stake BNB?
+can u tell me how to add bsc to metamask || How do I add BNB Smart Chain to MetaMask?
+whats the bsc chain id || What is the chain ID of BNB Smart Chain?
+y is bnb burned || Why is BNB burned?
+y did my tx fail || Why did my transaction fail?
+r gas fees high on bsc || Why are fees on BSC so low?
+wat is a seed phrase || What is a seed phrase?
+shud i share my seed phrase || Should I share my seed phrase with support?
+how 2 buy bnb || Where can I get BNB?
+wat is defi || What is DeFi?
+hey wat is pancakeswap || What is PancakeSwap?
+r bridges safe || Are bridges safe?
+wats a rug pull || What is a rug pull?
+wat is web3 || What is Web3?
+yo how fast r bsc blocks || How fast are blocks on BSC?
+is bnb gonna pump || What will BNB's price be tomorrow?
+shud i buy bnb now || Should I buy BNB?
+whats the weather like || What is the weather today?
+tell me a joke pls || Tell me a joke.
