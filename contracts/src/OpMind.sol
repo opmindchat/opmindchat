@@ -15,10 +15,10 @@ contract OpMind is ConfigOpMind {
     int256 internal constant EPS = 42950;
 
     uint256 internal constant KVL = 432;
-    uint256 public constant KV_ROW = 2592;
+    uint256 public constant KV_ROW = 1296;
     uint256 internal constant WBUF = 65536;
-    uint256 internal constant TOKEN_GAS = 44043648;
-    uint256 internal constant OUTV = 8192;
+    uint256 internal constant TOKEN_GAS = 21482880;
+    uint256 internal constant ASK_GAS = 15762560;
     uint256 internal constant KR = 4;
     uint256 internal constant KRD = 4;
     uint256 internal constant KRH = 2;
@@ -40,9 +40,9 @@ contract OpMind is ConfigOpMind {
     uint256 internal constant A_ATT = 89568;
     uint256 internal constant A_LOGT = 97760;
     uint256 internal constant A_LOGITS = 105952;
-    uint256 internal constant A_WBUF = 138720;
-    uint256 internal constant A_ADDRS = 204256;
-    uint256 internal constant ARENA = 208240;
+    uint256 internal constant A_WBUF = 114144;
+    uint256 internal constant A_ADDRS = 179680;
+    uint256 internal constant ARENA = 182444;
 
     address public immutable W;
     address public immutable TOK;
@@ -66,7 +66,7 @@ contract OpMind is ConfigOpMind {
         if (maxTokens > SEQ + 1 - ids.length) maxTokens = SEQ + 1 - ids.length;
         uint256 base = _arena();
         _initKV(base, ids.length + maxTokens - 1);
-        (, bytes memory text,) = _loop(base, ids, 0, maxTokens, tempQ16, seed, TOKEN_GAS);
+        (, bytes memory text,) = _loop(base, ids, 0, maxTokens, tempQ16, seed, ASK_GAS);
         if (text.length > 0 && text[0] == 0x20) {
             assembly ("memory-safe") { let n := sub(mload(text), 1) mcopy(add(text, 32), add(text, 33), n) mstore(text, n) }
         }

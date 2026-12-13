@@ -9,23 +9,24 @@ words.
 
 **Website** [opmind.chat](https://opmind.chat) · **X** [@opmindchat](https://x.com/opmindchat)
 
+**Contract** [`0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8`](https://bscscan.com/address/0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8#readContract) on BNB Smart Chain, verified on BscScan
+
 ## Ask it
 
-On [BscScan](https://bscscan.com), open the OpMind contract, choose **Contract → Read Contract**, fill in `ask` and
-press **Query**:
+On BscScan, open the [OpMind contract](https://bscscan.com/address/0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8#readContract)
+(**Contract → Read Contract**), fill in `ask` and press **Query**:
 
 | Field | Example |
 |---|---|
 | `prompt` (string) | `how do i stake bnb` |
 | `maxTokens` (uint256) | `64` |
 
-The answer comes back as the call's return value. The contract address is published on
-[opmind.chat](https://opmind.chat) after deployment.
+The whole answer comes back as the return value of that one call, usually within a few seconds.
 
 From code it is a plain `eth_call`:
 
 ```bash
-cast call <OpMind> "ask(string,uint256)(string)" "what is a smart contract" 64 \
+cast call 0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8 "ask(string,uint256)(string)" "what is a smart contract" 64 \
   --gas-limit 550000000 --rpc-url https://bsc-dataseed1.binance.org
 ```
 
@@ -47,6 +48,19 @@ question ──► Llama2Tokenizer ──► OpMind ──► answer
   instead of running out of gas. The model is sized so that a typical answer fits in the 550M gas that the BSC RPCs
   and BscScan allow per read call. `generate()` continues an answer across calls, with the KV cache passed back in
   calldata, for clients that want longer output.
+
+## Deployment
+
+| Contract | Address |
+|---|---|
+| OpMind | [`0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8`](https://bscscan.com/address/0x89891D4E5cB0cB2180D3C756799d74D54e5f38e8#code) |
+| Llama2Tokenizer | [`0x00374c1eC71877f30158A6E650acdc7dB0219370`](https://bscscan.com/address/0x00374c1eC71877f30158A6E650acdc7dB0219370#code) |
+| Weights index (135 data contracts) | [`0x2976c3e67AC260dd2AC675f3d7A7D6302e12aB14`](https://bscscan.com/address/0x2976c3e67AC260dd2AC675f3d7A7D6302e12aB14) |
+| Tokenizer index (6 data contracts) | [`0x1A78f839EFb87D6F3a6866e1F14E2D811D576460`](https://bscscan.com/address/0x1A78f839EFb87D6F3a6866e1F14E2D811D576460) |
+
+The model has 2.9 million parameters (d192, 3 layers, int8). A generated token costs about 14 million gas, and in a
+local test with the 550M gas limit 426 of 427 test questions got their whole answer in one call. Deploying all 145
+contracts used 754,703,440 gas (0.0377 BNB).
 
 ## Contracts
 
@@ -76,8 +90,9 @@ cd contracts && forge build --sizes
 3. `gen_answers_vllm.py`: the 72B model writes short answers (at most about fifteen words) for those messages, for
    real user messages and for wider crypto subjects.
 4. `shorten_answers.py`: the verified answers are shortened to the same length.
-5. `finetune_gen.py`: a pretrained d192 transformer is trimmed to four layers, its output vocabulary is reduced to
-   the 2,048 pieces the answers use, and it is fine-tuned on the generated and verified answers.
+5. `finetune_gen.py`: a pretrained d192 transformer is trimmed to three of its six layers (0, 1 and 5), its output
+   vocabulary is reduced to the 2,048 pieces the answers use, and it is fine-tuned on the generated and verified
+   answers.
 6. `judge_gen.py`: the 72B model grades the answers to the test sets as correct, partial or wrong.
 
 ## Limits

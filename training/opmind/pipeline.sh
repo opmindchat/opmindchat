@@ -17,6 +17,6 @@ PY
 $VLLM gen_answers_vllm.py --teacher "$TEACHER" --samples 2 --wide-rounds 6 --pool-max 50000 --out op_answers.jsonl
 $VLLM shorten_answers.py
 python3 build_dataset.py --extra out/gen72_v5_ok.jsonl --train-file qa_train_p6.jsonl
-python3 finetune_gen.py --init "$INIT" --out "$RUN" --keep-layers 0,1,2,3 --outv 2048 --gen-files op_answers.jsonl \
+python3 finetune_gen.py --init "$INIT" --out "$RUN" --keep-layers 0,1,5 --outv 2048 --gen-files op_answers.jsonl \
   --qa-file qa_train_p6.jsonl --qa-frac 0.25 --short short_answers.json --steps 40000 --max-answer 26 --dropout 0.1
 $VLLM judge_gen.py "$RUN"
